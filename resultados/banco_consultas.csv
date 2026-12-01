@@ -1,0 +1,4 @@
+tipo,kd_ms,exhaustiva_ms,veces_mas_rapido,coinciden
+dentro del mapa,0.0039,1.3074,338,1000
+cerca de un vértice,0.0027,1.3153,492,1000
+fuera del mapa,0.0445,1.2922,29,1000
