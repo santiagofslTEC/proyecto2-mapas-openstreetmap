@@ -1,0 +1,5 @@
+osmnx==2.2.0
+pyproj==3.8.0
+scipy==1.18.1
+matplotlib==3.11.2
+simpleai==0.8.3
