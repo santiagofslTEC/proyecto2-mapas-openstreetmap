@@ -7,7 +7,7 @@ from scipy.spatial import KDTree
 import kdtree
 import mapa
 from componente1_kdtree import generar_coordenadas
-from visualizar_kdtree import buscar_con_registro, region_del_mapa
+from visualizar_kdtree import buscar_con_registro, partir_region, region_del_mapa
 
 
 def imprimir_arbol(nodo, nivel=0):
@@ -24,6 +24,18 @@ def profundidades(nodo, nivel=0):
     if nodo.es_hoja():
         return [nivel]
     return profundidades(nodo.izquierda, nivel + 1) + profundidades(nodo.derecha, nivel + 1)
+
+
+# Cuenta las regiones finales que contienen el vértice de su hoja
+def contar_regiones(nodo, region):
+    if nodo.es_hoja():
+        x, y, _ = nodo.punto
+        xmin, xmax, ymin, ymax = region
+        if xmin <= x <= xmax and ymin <= y <= ymax:
+            return 1
+        return 0
+    izquierda, derecha = partir_region(nodo, region)
+    return contar_regiones(nodo.izquierda, izquierda) + contar_regiones(nodo.derecha, derecha)
 
 
 # Cuenta las hojas y los nodos internos que visita una búsqueda
@@ -65,6 +77,7 @@ def main():
     niveles = profundidades(raiz)
     print('Hojas:', len(niveles), '  Cortes para llegar a una hoja:',
           min(niveles), 'a', max(niveles))
+    print('Regiones que contienen su vértice:', contar_regiones(raiz, region), 'de', len(puntos))
 
     print('\n3. Nodos visitados en las 20 búsquedas')
     conversor = mapa.crear_conversor(G)
