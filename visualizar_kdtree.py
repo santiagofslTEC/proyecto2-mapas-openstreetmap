@@ -16,6 +16,7 @@ NIVELES_ARBOL = 4    # niveles de la figura del árbol (4 niveles = 16 regiones)
 
 COLORES_CORTE = ['#4a3aa7', '#1baf7a']    # cortes en x (morado) y en y (verde)
 ROJO, AZUL, GRIS = '#e34948', '#2a78d6', '#777777'
+AMARILLO = '#f2a600'
 AZUL_CLARO, GRIS_CALLE = '#cfe3f8', '#c4c4c4'
 
 
@@ -91,6 +92,17 @@ def punto_leyenda(color, texto):
     return Line2D([], [], marker='o', linestyle='', color=color, markersize=8, label=texto)
 
 
+# Marca el centro del mapa con una estrella
+def marcar_city_hall(ax, centro):
+    ax.scatter(centro[0], centro[1], marker='*', s=330, color=AMARILLO,
+               edgecolors='black', zorder=7)
+
+
+def estrella_leyenda():
+    return Line2D([], [], marker='*', linestyle='', color=AMARILLO, markeredgecolor='black',
+                  markersize=15, label='City Hall (centro del mapa)')
+
+
 def lineas_leyenda():
     return [Line2D([], [], color=COLORES_CORTE[0], linewidth=2,
                    label='Corte en x: izquierda = oeste, derecha = este'),
@@ -104,22 +116,40 @@ def guardar(fig, nombre):
     print('Figura guardada: resultados/' + nombre)
 
 
-# Figura 1: cortes del mapa con 1, 2, 4 y 6 niveles
-def figura_construccion(G, raiz, puntos, consultas, region):
-    fig, cuadros = plt.subplots(2, 2, figsize=(13, 14))
-    for ax, niveles in zip(cuadros.flat, [1, 2, 4, 6]):
-        dibujar_mapa(G, ax, puntos, region, ancho_calle=0.4, tam_punto=1)
-        dibujar_cortes(ax, raiz, region, niveles, ancho=2)
-        ax.scatter([q[0] for q in consultas], [q[1] for q in consultas],
-                   s=45, color=ROJO, edgecolors='white', zorder=4)
-        ax.set_title(f'Niveles de cortes: {niveles}   Regiones: {2 ** niveles}', fontsize=13)
+# Figura 1: cómo se va dividiendo el mapa hasta tener un vértice por región
+def figura_construccion(G, raiz, puntos, consultas, centro, region):
+    fig, cuadros = plt.subplots(3, 2, figsize=(13, 20.5))
+    cuadros = cuadros.flat
 
-    fig.suptitle('Cada corte divide los vértices de su región casi a la mitad', fontsize=17)
+    for i, niveles in enumerate([1, 2, 4, 6]):
+        dibujar_mapa(G, cuadros[i], puntos, region, ancho_calle=0.4, tam_punto=1)
+        dibujar_cortes(cuadros[i], raiz, region, niveles, ancho=2)
+        cuadros[i].set_title(f'Niveles de cortes: {niveles}   Regiones: {2 ** niveles}', fontsize=14)
+
+    # Árbol completo (100 alcanza para todos los niveles)
+    dibujar_mapa(G, cuadros[4], puntos, region, ancho_calle=0.1, tam_punto=0)
+    dibujar_cortes(cuadros[4], raiz, region, 100, ancho=0.3)
+    cuadros[4].set_title(f'Árbol completo   Regiones: {len(puntos):,}', fontsize=14)
+
+    # Acercamiento de 1 km x 1 km al árbol completo
+    vista = (centro[0] - 500, centro[0] + 500, centro[1] - 500, centro[1] + 500)
+    dibujar_mapa(G, cuadros[5], puntos, vista, ancho_calle=4, tam_punto=40)
+    dibujar_cortes(cuadros[5], raiz, region, 100, ancho=1.2)
+    cuadros[5].set_title('Acercamiento al City Hall: un vértice por región', fontsize=14)
+
+    for i in range(6):
+        if i < 4:
+            cuadros[i].scatter([q[0] for q in consultas], [q[1] for q in consultas],
+                               s=45, color=ROJO, edgecolors='white', zorder=4)
+        marcar_city_hall(cuadros[i], centro)
+
+    fig.suptitle('Construcción del árbol KD en el mapa de Los Ángeles', fontsize=19)
     fig.legend(handles=lineas_leyenda() + [
         punto_leyenda(GRIS, 'Vértice del mapa (está en el árbol)'),
         punto_leyenda(ROJO, 'Coordenada GPS (no está en el árbol)'),
-    ], loc='lower center', ncol=2, fontsize=12, frameon=False)
-    fig.subplots_adjust(left=0.02, right=0.98, bottom=0.07, top=0.92, wspace=0.04, hspace=0.09)
+        estrella_leyenda(),
+    ], loc='lower center', ncol=2, fontsize=13, frameon=False)
+    fig.subplots_adjust(left=0.02, right=0.98, bottom=0.07, top=0.94, wspace=0.04, hspace=0.08)
     guardar(fig, 'kdtree_construccion.png')
 
 
@@ -172,12 +202,13 @@ def dibujar_arbol(ax_mapa, ax_arbol, nodo, region, numero, nivel, x):
 
 
 # Figura 2: los mismos cortes en el mapa y en el árbol
-def figura_arbol(G, raiz, puntos, region):
+def figura_arbol(G, raiz, puntos, centro, region):
     fig, (ax_mapa, ax_arbol) = plt.subplots(2, 1, figsize=(17, 22), height_ratios=[1.75, 1])
     dibujar_mapa(G, ax_mapa, puntos, region, ancho_calle=0.4, tam_punto=1)
     dibujar_arbol(ax_mapa, ax_arbol, raiz, region, numero=1, nivel=0, x=0.5)
+    marcar_city_hall(ax_mapa, centro)
 
-    ax_mapa.set_title('En el mapa: cada corte divide una región', fontsize=17)
+    ax_mapa.set_title('En el mapa de Los Ángeles: cada corte divide una región', fontsize=17)
     ax_arbol.set_title('En el árbol: cada corte es un nodo interno', fontsize=17)
     ax_arbol.set_xlim(0, 1)
     ax_arbol.set_ylim(-NIVELES_ARBOL - 0.45, 0.35)
@@ -185,7 +216,7 @@ def figura_arbol(G, raiz, puntos, region):
 
     fig.suptitle(f'Los primeros {NIVELES_ARBOL} niveles del árbol KD: '
                  f'{2 ** NIVELES_ARBOL - 1} cortes y {2 ** NIVELES_ARBOL} regiones', fontsize=21)
-    fig.legend(handles=lineas_leyenda(), loc='lower center', ncol=2, fontsize=15, frameon=False)
+    fig.legend(handles=lineas_leyenda() + [estrella_leyenda()], loc='lower center', ncol=3, fontsize=15, frameon=False)
     fig.subplots_adjust(left=0.03, right=0.97, bottom=0.04, top=0.93, hspace=0.07)
     guardar(fig, 'kdtree_arbol.png')
 
@@ -218,7 +249,7 @@ def figura_busqueda(G, raiz, puntos, q, region):
     ax.scatter(cercano[0], cercano[1], s=150, color=AZUL, edgecolors='white', zorder=5)
     ax.scatter(q[0], q[1], s=150, color=ROJO, edgecolors='white', zorder=5)
 
-    ax.set_title(f'Coordenada {COORDENADA}: se revisaron {len(hojas)} de '
+    ax.set_title(f'Los Ángeles, coordenada {COORDENADA}: se revisaron {len(hojas)} de '
                  f'{len(puntos):,} hojas; las demás se podaron', fontsize=15)
     fig.legend(handles=[
         punto_leyenda(ROJO, 'Coordenada GPS'),
@@ -240,11 +271,12 @@ def main():
     puntos = mapa.puntos_del_grafo(G)
     conversor = mapa.crear_conversor(G)
     consultas = [mapa.latlon_a_xy(conversor, lat, lon) for lat, lon in generar_coordenadas(G)]
+    centro = mapa.latlon_a_xy(conversor, mapa.CENTRO[0], mapa.CENTRO[1])
     raiz = kdtree.construir_kd(puntos)
     region = region_del_mapa(puntos)
 
-    figura_construccion(G, raiz, puntos, consultas, region)
-    figura_arbol(G, raiz, puntos, region)
+    figura_construccion(G, raiz, puntos, consultas, centro, region)
+    figura_arbol(G, raiz, puntos, centro, region)
     figura_busqueda(G, raiz, puntos, consultas[COORDENADA - 1], region)
     plt.show()    # abre las figuras en ventanas donde se puede hacer zoom
 
