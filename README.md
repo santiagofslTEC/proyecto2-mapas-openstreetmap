@@ -27,12 +27,14 @@ Hay que correr los archivos desde la carpeta del proyecto, con el entorno activa
 
 ```bash
 python componente1_kdtree.py   # experimento
+python banco_pruebas.py        # tamaños de mapa y tipos de consulta
 python validar_kdtree.py       # pruebas
 python visualizar_kdtree.py    # figuras
 ```
 
 - `componente1_kdtree.py` reemplaza la tabla y el mapa de `resultados/`. Los tiempos cambian en cada
   corrida, así que si se vuelve a correr hay que actualizar el reporte.
+- `banco_pruebas.py` reemplaza los archivos `banco_*` de `resultados/`. También cambian sus tiempos.
 - `visualizar_kdtree.py` reemplaza las figuras `kdtree_*.png`, pero no cambia los tiempos.
 - **No hay que borrar `datos/`.** Ahí está el mapa que usamos todos. Si se descarga otra vez, los
   vértices pueden cambiar porque OpenStreetMap se actualiza.
@@ -44,6 +46,7 @@ python visualizar_kdtree.py    # figuras
 | `mapa.py` | Carga el mapa y convierte coordenadas (lo usan todos los componentes) | listo |
 | `kdtree.py` | Árbol KD, vecino más cercano y búsqueda exhaustiva | listo |
 | `componente1_kdtree.py` | Experimento del componente 1 | listo |
+| `banco_pruebas.py` | Compara tamaños de mapa y tipos de consulta | listo |
 | `visualizar_kdtree.py` | Figuras del árbol KD | listo |
 | `validar_kdtree.py` | Pruebas del árbol KD | listo |
 | `busquedas.py` | Componente 2: algoritmos de búsqueda | pendiente |
@@ -96,5 +99,9 @@ id_vertice = punto[2]                                  # punto = (x, y, id)
   Algunos puntos iguales al corte pueden quedar a la derecha, pero la búsqueda sigue siendo correcta.
 - **¿Por qué se repite 100 veces cada búsqueda?** Una búsqueda tarda microsegundos y una sola
   medición varía mucho.
-- **¿Cómo se comprobó?** Coincide con la búsqueda exhaustiva en las 20 coordenadas y con scipy en
-  5,000 consultas al azar. Para repetir la prueba con scipy: `python validar_kdtree.py`.
+- **¿Qué pasa si crece el mapa?** Con 14.4 veces más vértices, la exhaustiva tardó 14.4 veces más y
+  el árbol solo 1.4 veces más.
+- **¿Cuándo funciona peor el árbol?** Cuando la consulta está lejos del mapa, porque se puede podar
+  menos. Tardó unas 11 veces más que dentro del mapa, pero fue 29 veces más rápido que la exhaustiva.
+- **¿Cómo se comprobó?** Coincide con la búsqueda exhaustiva en las 20 coordenadas y en 8,000
+  comparaciones del banco de pruebas. También coincide con scipy en 5,000 consultas al azar. Para repetir la prueba con scipy: `python validar_kdtree.py`.
