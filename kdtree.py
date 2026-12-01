@@ -72,3 +72,13 @@ def buscar(nodo, q, mejor, mejor_d2):
         mejor, mejor_d2 = buscar(lejana, q, mejor, mejor_d2)
 
     return mejor, mejor_d2
+
+
+# Búsqueda sin árbol, revisa todos los puntos
+def busqueda_exhaustiva(puntos, q):
+    mejor, mejor_d2 = None, float('inf')
+    for punto in puntos:
+        d2 = distancia2(q, punto)
+        if d2 < mejor_d2:
+            mejor, mejor_d2 = punto, d2
+    return mejor, mejor_d2 ** 0.5
