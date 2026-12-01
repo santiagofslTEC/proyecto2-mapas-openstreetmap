@@ -40,8 +40,8 @@ def medir(busqueda, datos, q):
     return punto, distancia, tiempo * 1000
 
 
-# Coordenadas en rojo y su vértice más cercano en azul
-def dibujar_mapa(G, consultas, encontrados):
+# Coordenadas en rojo, su vértice más cercano en azul y el City Hall con estrella
+def dibujar_mapa(G, consultas, encontrados, centro):
     fig, ax = ox.plot_graph(G, show=False, close=False, node_size=0,
                             edge_color='#bbbbbb', edge_linewidth=0.4, bgcolor='white')
     for i in range(len(consultas)):
@@ -50,7 +50,10 @@ def dibujar_mapa(G, consultas, encontrados):
         ax.scatter(q[0], q[1], c='red', s=25, zorder=3)
         ax.scatter(punto[0], punto[1], c='blue', s=25, zorder=3)
         ax.annotate(str(i + 1), q, fontsize=8, xytext=(3, 3), textcoords='offset points')
-    ax.set_title('Coordenadas de prueba (rojo) y vértice más cercano (azul)')
+    ax.scatter(centro[0], centro[1], marker='*', s=200, c='#f2a600', edgecolors='black',
+               zorder=4, label='City Hall (centro del mapa)')
+    ax.legend(loc='lower center', bbox_to_anchor=(0.5, -0.06), frameon=False, fontsize=8)
+    ax.set_title('Los Ángeles: coordenadas (rojo) y vértice más cercano (azul)', fontsize=10)
     fig.savefig('resultados/componente1_mapa.png', dpi=200, bbox_inches='tight')
     plt.close(fig)
 
@@ -97,7 +100,8 @@ def main():
         escritor.writerow(['num', 'lat', 'lon', 'vertice_mas_cercano', 'distancia_m',
                            'tiempo_kd_ms', 'tiempo_exhaustiva_ms', 'mismo_resultado'])
         escritor.writerows(filas)
-    dibujar_mapa(G, consultas, encontrados)
+    centro = mapa.latlon_a_xy(conversor, mapa.CENTRO[0], mapa.CENTRO[1])
+    dibujar_mapa(G, consultas, encontrados, centro)
     print('Resultados guardados en resultados/')
 
 
