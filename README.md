@@ -3,6 +3,15 @@
 Análisis y diseño de algoritmos avanzados. Zona: 8 km hacia cada lado del City Hall de Los Ángeles
 (14,443 vértices y 41,335 aristas).
 
+## Estado actual
+
+- **Componente 1 terminado:** búsqueda del vértice más cercano con KD-Tree.
+- **Componente 2 terminado:** BFS, DFS, UCS, IDDFS, búsqueda bidireccional, Greedy y A*, con pruebas
+  oficiales sobre 15 parejas de nodos.
+- **Componente 3 pendiente:** hospitales, regiones de Voronoi y cálculo de rutas de emergencia.
+- También quedan pendientes la integración final con el componente 3, su evaluación y, si se incluye,
+  la interfaz gráfica de puntos extra.
+
 ## Instalación
 
 Usamos Python 3.13. En Mac:
@@ -30,14 +39,21 @@ python componente1_kdtree.py   # experimento
 python banco_pruebas.py        # tamaños de mapa y tipos de consulta
 python validar_kdtree.py       # pruebas
 python visualizar_kdtree.py    # figuras
+python componente2_rutas.py    # experimento oficial de rutas
 ```
 
 - `componente1_kdtree.py` reemplaza la tabla y el mapa de `resultados/`. Los tiempos cambian en cada
   corrida, así que si se vuelve a correr hay que actualizar el reporte.
 - `banco_pruebas.py` reemplaza los archivos `banco_*` de `resultados/`. También cambian sus tiempos.
 - `visualizar_kdtree.py` reemplaza las figuras `kdtree_*.png`, pero no cambia los tiempos.
+- `componente2_rutas.py` reemplaza `componente2_rutas.csv` y las figuras `componente2_*.png`.
 - **No hay que borrar `datos/`.** Ahí está el mapa que usamos todos. Si se descarga otra vez, los
   vértices pueden cambiar porque OpenStreetMap se actualiza.
+
+**Los experimentos oficiales ya fueron ejecutados. No hay que volver a correr
+`componente1_kdtree.py`, `banco_pruebas.py` ni `componente2_rutas.py` salvo que el equipo decida
+repetir las mediciones y actualizar también el reporte.** Los tiempos cambian entre ejecuciones y
+estos programas sobrescriben resultados existentes.
 
 ## Archivos
 
@@ -49,8 +65,8 @@ python visualizar_kdtree.py    # figuras
 | `banco_pruebas.py` | Compara tamaños de mapa y tipos de consulta | listo |
 | `visualizar_kdtree.py` | Figuras del árbol KD | listo |
 | `validar_kdtree.py` | Pruebas del árbol KD | listo |
-| `busquedas.py` | Componente 2: algoritmos de búsqueda | pendiente |
-| `componente2_rutas.py` | Componente 2: 7 algoritmos en 15 parejas | pendiente |
+| `busquedas.py` | Componente 2: siete algoritmos y utilidades para rutas | listo |
+| `componente2_rutas.py` | Componente 2: 7 algoritmos en 15 parejas y gráficas | listo |
 | `emergencias.py` | Componente 3: hospitales, Voronoi y ruta | pendiente |
 | `componente3_emergencias.py` | Componente 3: evaluación | pendiente |
 | `interfaz.py` | Puntos extra: elegir origen y destino, con Voronoi | pendiente |
@@ -74,6 +90,179 @@ id_vertice = punto[2]                                  # punto = (x, y, id)
 
 `id_vertice` es el ID del vértice en el grafo `G`. Cada arista tiene `length` (metros),
 `speed_kph` (km/h) y `travel_time` (segundos).
+
+## Componente 2: planeación de rutas
+
+`busquedas.py` contiene los algoritmos reutilizables. Todos reciben el grafo dirigido y los IDs de
+los nodos de origen y destino. Regresan una lista de IDs desde el origen hasta el destino, o `None`
+si no existe una ruta.
+
+Se usan seis funciones de SimpleAI y una implementación propia:
+
+| Algoritmo | Implementación | Qué prioriza |
+|---|---|---|
+| BFS | `simpleai.search.breadth_first` | Menor número de aristas |
+| DFS | `simpleai.search.depth_first` | Profundidad; no garantiza una ruta corta |
+| UCS | `simpleai.search.uniform_cost` | Menor suma de `length` |
+| IDDFS | `simpleai.search.iterative_limited_depth_first` | Menor número de aristas si termina |
+| Greedy Best-First | `simpleai.search.greedy` | Heurística hacia el destino |
+| A* | `simpleai.search.astar` | Costo acumulado más heurística |
+| Bidireccional | Implementación manual con dos colas | Menor número de aristas |
+
+### Funciones disponibles en `busquedas.py`
+
+| Función | Parámetros | Regresa |
+|---|---|---|
+| `buscar_bfs(grafo, origen, destino)` | Grafo e IDs de nodos | Ruta o `None` |
+| `buscar_dfs(grafo, origen, destino)` | Grafo e IDs de nodos | Ruta o `None` |
+| `buscar_ucs(grafo, origen, destino)` | Grafo e IDs de nodos | Ruta óptima por metros o `None` |
+| `buscar_iddfs(grafo, origen, destino)` | Grafo e IDs de nodos | Ruta de menor profundidad o `None` |
+| `buscar_bidireccional(grafo, origen, destino)` | Grafo e IDs de nodos | Ruta de menor profundidad o `None` |
+| `buscar_greedy(grafo, origen, destino)` | Grafo e IDs de nodos | Ruta o `None` |
+| `buscar_astar(grafo, origen, destino)` | Grafo e IDs de nodos | Ruta óptima por metros o `None` |
+| `longitud_ruta(grafo, ruta)` | Grafo y lista de IDs | Longitud en metros; `None` si la ruta no existe o contiene una arista inválida |
+| `ruta_valida(grafo, ruta, origen, destino)` | Grafo, ruta y extremos esperados | `True` o `False` |
+| `ruta_de_solucion(solucion)` | Nodo solución de SimpleAI | Lista de IDs o `None` |
+
+`ProblemaRuta(grafo, origen, destino)` hereda de `SearchProblem`. Sus estados son IDs de nodos y
+define `actions`, `result`, `is_goal`, `cost` y `heuristic` para que SimpleAI pueda recorrer el mapa.
+Normalmente los demás componentes deben usar las funciones `buscar_*`, no llamar estos métodos
+directamente.
+
+### Ejemplo: coordenadas GPS, KD-Tree y A*
+
+Este ejemplo usa una pareja real de las pruebas oficiales:
+
+```python
+import busquedas
+import kdtree
+import mapa
+
+G = mapa.cargar_grafo()
+conversor = mapa.crear_conversor(G)
+raiz = kdtree.construir_kd(mapa.puntos_del_grafo(G))   # construir una sola vez
+
+# Coordenadas en orden (latitud, longitud)
+gps_origen = (34.0029135, -118.2731891)
+gps_destino = (34.0075222, -118.2613233)
+
+q_origen = mapa.latlon_a_xy(conversor, gps_origen[0], gps_origen[1])
+q_destino = mapa.latlon_a_xy(conversor, gps_destino[0], gps_destino[1])
+
+punto_origen, _ = kdtree.vecino_mas_cercano(raiz, q_origen)
+punto_destino, _ = kdtree.vecino_mas_cercano(raiz, q_destino)
+origen = punto_origen[2]
+destino = punto_destino[2]
+
+ruta = busquedas.buscar_astar(G, origen, destino)
+if busquedas.ruta_valida(G, ruta, origen, destino):
+    print('Nodos de la ruta:', ruta)
+    print('Longitud:', busquedas.longitud_ruta(G, ruta), 'm')
+else:
+    print('No se encontró una ruta')
+```
+
+### Grafo, costos y heurística
+
+- El mapa es un `MultiDiGraph` dirigido. Los algoritmos avanzan por `successors`; la mitad que sale
+  del destino en la búsqueda bidireccional recorre `predecessors`. Así se respetan sentidos únicos.
+- Puede haber varias aristas entre dos nodos. El costo y la longitud de una ruta siempre usan la
+  arista paralela con el menor `length`.
+- El costo de UCS y A* es `length`, en metros. `travel_time` y `speed_kph` existen, pero no se usan
+  como costo en el componente 2.
+- Greedy y A* usan la distancia euclidiana entre coordenadas proyectadas `x/y`. Un pequeño factor de
+  escala corrige la diferencia entre UTM y `length`, por lo que la heurística permanece admisible y
+  consistente. El factor se calcula una vez y se guarda en `G.graph['_factor_heuristica']`.
+- No se usan funciones de NetworkX u OSMnx que resuelvan directamente las búsquedas.
+
+IDDFS usa `graph_search=False` porque SimpleAI puede descartar una llegada menos profunda cuando
+marca estados repetidos globalmente. Cada iteración sí tiene un límite de profundidad. Además se
+comprueba antes si el destino es alcanzable, porque la función de SimpleAI no termina sola cuando no
+hay solución.
+
+### Pruebas y resultados oficiales
+
+El experimento completo se ejecuta con:
+
+```bash
+python componente2_rutas.py
+```
+
+Usa la semilla 7 y prepara 15 parejas: cinco cortas, cinco medias y cinco largas. Construye el
+KD-Tree una sola vez, precalcula el factor de la heurística y mide cada búsqueda con
+`time.perf_counter`. IDDFS se ejecuta en otro proceso con un límite de 5 segundos para distinguir
+`tiempo agotado` de `sin ruta`.
+
+El límite pertenece a `componente2_rutas.py`; `buscar_iddfs` por sí sola no tiene timeout. Para una
+aplicación interactiva o una prueba nueva hay que envolverla con un límite externo y registrar el
+agotamiento por separado, sin tratarlo como una ruta inexistente.
+
+Genera o reemplaza estos archivos:
+
+- `resultados/componente2_rutas.csv`: 105 filas, una por consulta y algoritmo.
+- `resultados/componente2_tiempos.png`: tiempos; usa escala logarítmica.
+- `resultados/componente2_longitudes.png`: longitudes de rutas exitosas.
+- `resultados/componente2_estados.png`: consultas exitosas y tiempos agotados.
+- `resultados/componente2_mapa_rutas.png`: rutas de una pareja sobre el mapa.
+
+Los resultados oficiales actuales son:
+
+| Algoritmo | Exitosas | Tiempo agotado | Tiempo promedio de consultas exitosas |
+|---|---:|---:|---:|
+| BFS | 15 | 0 | 47.538 ms |
+| DFS | 15 | 0 | 479.451 ms |
+| UCS | 15 | 0 | 50.371 ms |
+| IDDFS | 4 | 11 | 45.720 ms |
+| Bidireccional | 15 | 0 | 0.647 ms |
+| Greedy | 15 | 0 | 0.514 ms |
+| A* | 15 | 0 | 4.891 ms |
+
+En total hubo 94 rutas exitosas. UCS y A* coincidieron en el costo óptimo en las 15 parejas. BFS,
+IDDFS y bidireccional coincidieron en el número mínimo de aristas en las cuatro consultas donde
+IDDFS terminó. La limitación principal de IDDFS es el crecimiento rápido de la búsqueda de árbol:
+11 de sus 15 ejecuciones alcanzaron el límite de 5 segundos y se dejaron sin longitud ni ruta, en
+lugar de inventar resultados.
+
+## Coordenadas y reutilización para el componente 3
+
+- `lat/lon` son coordenadas GPS en grados (`EPSG:4326`). Se usan para datos externos y para APIs como
+  geopy, siempre en orden `(latitud, longitud)`.
+- `x/y` son coordenadas UTM en metros (`EPSG:32611`). Se usan en el KD-Tree, la heurística, Voronoi,
+  distancias euclidianas y dibujos sobre el grafo.
+- Para convertir GPS a las coordenadas del grafo se debe usar `mapa.crear_conversor(G)` y
+  `mapa.latlon_a_xy(conversor, lat, lon)`. No se deben pasar `x/y` a geopy.
+- Conviene conservar tanto `lat/lon` como `x/y` para cada hospital: GPS para fuentes externas y UTM
+  para las operaciones geométricas.
+
+Para el componente 3 se puede reutilizar este flujo:
+
+1. Cargar `G` una sola vez con `mapa.cargar_grafo()`.
+2. Construir una sola raíz KD con `kdtree.construir_kd(mapa.puntos_del_grafo(G))`.
+3. Convertir la ubicación de cada hospital a `x/y` y obtener su nodo con
+   `kdtree.vecino_mas_cercano`.
+4. Construir las regiones de Voronoi con coordenadas proyectadas.
+5. Calcular rutas con `busquedas.buscar_astar` o `busquedas.buscar_ucs` y comprobarlas con
+   `ruta_valida` y `longitud_ruta`.
+
+No hay que cambiar la región, descargar otro mapa ni modificar `mapa.py` o `kdtree.py` sin acuerdo
+del equipo.
+
+## Trabajo con Git y Pull Requests
+
+Cada componente o cambio debe desarrollarse en una rama independiente, nunca directamente en
+`main`. Antes de crearla hay que guardar o revisar cualquier cambio pendiente:
+
+```bash
+git status
+git switch main
+git pull --ff-only
+git switch -c componente3-emergencias
+```
+
+Hay que revisar `git diff` y ejecutar solo las pruebas necesarias antes de preparar un commit. Los
+commits y pushes se hacen únicamente cuando el equipo los autorice. Después se sube la rama y se
+abre un Pull Request hacia `main` para revisión; no se hace merge directo sin aprobación. No se deben
+incluir `.venv/`, cachés ni resultados regenerados por accidente.
 
 ## Notas para la entrevista
 
