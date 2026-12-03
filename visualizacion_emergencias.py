@@ -12,7 +12,7 @@ FONDO = '#14243a'
 CALLES = '#bccadb'
 HOSPITAL = '#ff8991'
 CENTRO = '#77e2d3'
-ORIGEN = '#f8fafc'
+ORIGEN = '#61dfa6'
 DESTINO = '#ff9d65'
 RUTA = '#ffdf70'
 
@@ -27,7 +27,7 @@ def mapa_base(ax, G, area):
     ax.set_navigate(True)
 
 
-def capa_voronoi(ax, regiones):
+def capa_voronoi(ax, regiones, alpha=0.39, destacar=False):
     poligonos, colores = [], []
     paleta = plt.get_cmap('tab20').colors
     for indice, region in enumerate(regiones):
@@ -37,25 +37,33 @@ def capa_voronoi(ax, regiones):
             if parte.geom_type == 'Polygon':
                 poligonos.append(Polygon(parte.exterior.coords))
                 colores.append(paleta[(7 * indice) % len(paleta)])
-    capa = PatchCollection(poligonos, facecolors=colores, edgecolors='#dae7f4',
-                           alpha=0.39, linewidths=0.8, zorder=0.8)
+    capa = PatchCollection(poligonos, facecolors='#4bcbbd' if destacar else colores,
+                           edgecolors='#a6fff2' if destacar else '#dae7f4',
+                           alpha=alpha, linewidths=2.5 if destacar else 0.8,
+                           zorder=0.9 if destacar else 0.8)
     ax.add_collection(capa)
     return capa
 
 
-def marcar_centros(ax, centros):
+def marcar_centros(ax, centros, clasificar=tipo_centro):
+    artistas = []
     for es_hospital, color, marca, tamano in [(True, HOSPITAL, 'P', 63),
                                               (False, CENTRO, 'o', 22)]:
-        seleccion = [c for c in centros if (tipo_centro(c) == 'Hospital') == es_hospital]
-        ax.scatter([c['x'] for c in seleccion], [c['y'] for c in seleccion],
-                   marker=marca, s=tamano, c=color, edgecolors=FONDO,
-                   linewidths=0.65, zorder=3)
+        seleccion = [c for c in centros if (clasificar(c) == 'Hospital') == es_hospital]
+        artistas.append(ax.scatter([c['x'] for c in seleccion], [c['y'] for c in seleccion],
+                                   marker=marca, s=tamano, c=color, edgecolors=FONDO,
+                                   linewidths=0.65, zorder=3))
+    return artistas
+
+
+def aristas_ruta(G, ruta):
+    for u, v in zip(ruta, ruta[1:]):
+        yield u, v, min(G[u][v].values(), key=lambda datos: datos['length'])
 
 
 def dibujar_ruta(ax, G, ruta):
     segmentos = []
-    for u, v in zip(ruta, ruta[1:]):
-        arista = min(G[u][v].values(), key=lambda datos: datos['length'])
+    for u, v, arista in aristas_ruta(G, ruta):
         if 'geometry' in arista:
             segmentos.append(arista['geometry'].coords)
         else:
@@ -72,7 +80,7 @@ def marcador(ax, x, y, color, marca='o'):
                       linewidths=1.5, zorder=6)
 
 
-def simbolos_leyenda(con_ruta=False, con_centros=True, con_voronoi=True):
+def simbolos_leyenda(con_ruta=False, con_centros=True, con_voronoi=True, ruta_label='Ruta A*'):
     simbolos = []
     if con_centros:
         simbolos.extend([
@@ -85,6 +93,6 @@ def simbolos_leyenda(con_ruta=False, con_centros=True, con_voronoi=True):
         simbolos.extend([
             Line2D([], [], marker='o', color=ORIGEN, linestyle='', label='Origen en la red'),
             Line2D([], [], marker='D', color=DESTINO, linestyle='', label='Destino en la red'),
-            Line2D([], [], color=RUTA, linewidth=3, label='Ruta A*'),
+            Line2D([], [], color=RUTA, linewidth=3, label=ruta_label),
         ])
     return simbolos
