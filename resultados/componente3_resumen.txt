@@ -1,0 +1,10 @@
+Semilla 7. Cuadrícula 5 × 4. 20 consultas.
+21 hospitales, 65 otros centros, 86 regiones.
+Inicialización total: 3487.373 ms (preparación 3425.711 ms, heurística 61.662 ms).
+Rutas A* exitosas: 20/20.
+Centros inalcanzables por A*: 0.
+Estados A*: {'ok': 20}. Estados UCS: {'ok': 20}.
+Coincidencias de longitud A*/UCS: 20/20 pares válidos.
+Consulta completa: 2.018 ms en promedio (20 mediciones).
+Solo búsqueda A*: 1.733 ms en promedio (20 mediciones).
+Solo búsqueda UCS: 7.530 ms en promedio (20 mediciones).

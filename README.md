@@ -8,13 +8,15 @@ Análisis y diseño de algoritmos avanzados. Zona: 8 km hacia cada lado del City
 - **Componente 1 terminado:** búsqueda del vértice más cercano con KD-Tree.
 - **Componente 2 terminado:** BFS, DFS, UCS, IDDFS, búsqueda bidireccional, Greedy y A*, con pruebas
   oficiales sobre 15 parejas de nodos.
-- **Componente 3 pendiente:** hospitales, regiones de Voronoi y cálculo de rutas de emergencia.
-- También quedan pendientes la integración final con el componente 3, su evaluación y, si se incluye,
-  la interfaz gráfica de puntos extra.
+- **Componente 3 terminado:** centros de salud de OSM, regiones de Voronoi, rutas con A* y evaluación
+  reproducible sobre 20 ubicaciones.
+- **Interfaz interactiva:** planeador por clics y consulta del centro asignado por Voronoi.
 
 ## Instalación
 
-Usamos Python 3.13. En Mac:
+Usamos Python 3.13. `pyproj` está fijado en `3.7.2`, versión probada con OSMnx 2.2.0 y el
+resto de las dependencias. En la Mac de pruebas, `3.8.0` intentó compilarse y requirió PROJ
+del sistema. En Mac:
 
 ```bash
 python3.13 -m venv .venv
@@ -40,6 +42,8 @@ python banco_pruebas.py        # tamaños de mapa y tipos de consulta
 python validar_kdtree.py       # pruebas
 python visualizar_kdtree.py    # figuras
 python componente2_rutas.py    # experimento oficial de rutas
+python componente3_emergencias.py  # evaluación de emergencias
+python interfaz.py                 # mapa interactivo
 ```
 
 - `componente1_kdtree.py` reemplaza la tabla y el mapa de `resultados/`. Los tiempos cambian en cada
@@ -47,6 +51,14 @@ python componente2_rutas.py    # experimento oficial de rutas
 - `banco_pruebas.py` reemplaza los archivos `banco_*` de `resultados/`. También cambian sus tiempos.
 - `visualizar_kdtree.py` reemplaza las figuras `kdtree_*.png`, pero no cambia los tiempos.
 - `componente2_rutas.py` reemplaza `componente2_rutas.csv` y las figuras `componente2_*.png`.
+- `componente3_emergencias.py` genera su CSV, resumen y figuras con prefijo `componente3_`.
+- `interfaz.py` permite elegir origen y destino en el planeador o una ubicación en emergencias.
+  Usa la rueda para acercar y la barra de Matplotlib para desplazar el mapa. Los centros se asignan
+  por proximidad geométrica. La capacidad médica queda fuera del cálculo.
+- Para abrir la interfaz se necesita un entorno gráfico. Con `datos/grafo_proyectado.graphml` y
+  `datos/centros_salud.json` presentes, la interfaz y la evaluación del componente 3 funcionan sin
+  Internet. El área de servicio es el rectángulo UTM que contiene los vértices. Si el centro
+  asignado es inalcanzable en el grafo dirigido, la interfaz conserva el centro y muestra el estado.
 - **No hay que borrar `datos/`.** Ahí está el mapa que usamos todos. Si se descarga otra vez, los
   vértices pueden cambiar porque OpenStreetMap se actualiza.
 
@@ -67,9 +79,11 @@ estos programas sobrescriben resultados existentes.
 | `validar_kdtree.py` | Pruebas del árbol KD | listo |
 | `busquedas.py` | Componente 2: siete algoritmos y utilidades para rutas | listo |
 | `componente2_rutas.py` | Componente 2: 7 algoritmos en 15 parejas y gráficas | listo |
-| `emergencias.py` | Componente 3: hospitales, Voronoi y ruta | pendiente |
-| `componente3_emergencias.py` | Componente 3: evaluación | pendiente |
-| `interfaz.py` | Puntos extra: elegir origen y destino, con Voronoi | pendiente |
+| `emergencias.py` | Componente 3: centros de salud, Voronoi y ruta | listo |
+| `datos/centros_salud.json` | Caché de establecimientos de OpenStreetMap | listo |
+| `componente3_emergencias.py` | Evaluación reproducible con A* y UCS | listo |
+| `visualizacion_emergencias.py` | Capas compartidas por el experimento y la interfaz | listo |
+| `interfaz.py` | Planeador y emergencias en un mapa interactivo | listo |
 
 ## Cómo usar el componente 1 en los demás
 

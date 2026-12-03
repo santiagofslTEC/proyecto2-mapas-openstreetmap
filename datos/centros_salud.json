@@ -1,0 +1,4660 @@
+{
+  "firma": {
+    "limites": [
+      377204.13663286465,
+      3760772.960597978,
+      393385.29450361314,
+      3776797.3721106476
+    ],
+    "crs": "EPSG:32611",
+    "etiquetas": {
+      "amenity": [
+        "hospital",
+        "clinic"
+      ],
+      "healthcare": [
+        "hospital",
+        "clinic",
+        "centre"
+      ]
+    },
+    "version": 1
+  },
+  "fuente": "OpenStreetMap",
+  "fecha_consulta": "2026-12-03T17:04:20.283905+00:00",
+  "registros": [
+    {
+      "id": "node/358826153",
+      "etiquetas": {
+        "name": "Los Angeles Community Hospital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "yes"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.1864606,
+          34.0191797
+        ]
+      }
+    },
+    {
+      "id": "node/358850991",
+      "etiquetas": {
+        "name": "East Los Angeles Health Center",
+        "amenity": "clinic",
+        "healthcare": "counselling"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.160444,
+          34.0206711
+        ]
+      }
+    },
+    {
+      "id": "node/2556689683",
+      "etiquetas": {
+        "name": "Kedren Community Health Center",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "no"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2661911,
+          34.0073173
+        ]
+      }
+    },
+    {
+      "id": "node/2657044914",
+      "etiquetas": {
+        "name": "Los Angeles Medical Center Cosmetic Surgery",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.275106,
+          34.0572495
+        ]
+      }
+    },
+    {
+      "id": "node/3800035754",
+      "etiquetas": {
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.3086789,
+          34.0162386
+        ]
+      }
+    },
+    {
+      "id": "node/5514004014",
+      "etiquetas": {
+        "name": "Orthopaedic Institute for Children",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2735944,
+          34.0276974
+        ]
+      }
+    },
+    {
+      "id": "node/5517590023",
+      "etiquetas": {
+        "name": "USC Roski Eye Institute",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2024086,
+          34.0617414
+        ]
+      }
+    },
+    {
+      "id": "node/5695396194",
+      "etiquetas": {
+        "name": "Santa Ana Women's Clinic",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.3098525,
+          34.0440821
+        ]
+      }
+    },
+    {
+      "id": "node/8011433008",
+      "etiquetas": {
+        "name": "Hollywood Mental Health Center",
+        "healthcare": "centre"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.3263653,
+          34.0933344
+        ]
+      }
+    },
+    {
+      "id": "node/8290346383",
+      "etiquetas": {
+        "name": "Urgent Care at Vermont",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2915449,
+          34.0942312
+        ]
+      }
+    },
+    {
+      "id": "node/8290346384",
+      "etiquetas": {
+        "name": "Vermont Health Care Center",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.291543,
+          34.0943666
+        ]
+      }
+    },
+    {
+      "id": "node/8290346389",
+      "etiquetas": {
+        "name": "Clinica Medica San Miguel",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.291952,
+          34.0911212
+        ]
+      }
+    },
+    {
+      "id": "node/8290346390",
+      "etiquetas": {
+        "name": "Los Angeles Medical Diagnostics",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2919519,
+          34.0915603
+        ]
+      }
+    },
+    {
+      "id": "node/8290346399",
+      "etiquetas": {
+        "name": "Fountain Medical Clinic",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.291953,
+          34.0925083
+        ]
+      }
+    },
+    {
+      "id": "node/8290346400",
+      "etiquetas": {
+        "name": "The Doctor's - Los Angeles - Medical Clinic",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.291953,
+          34.0925466
+        ]
+      }
+    },
+    {
+      "id": "node/9211554934",
+      "etiquetas": {
+        "name": "Joshua House Health Center",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2485451,
+          34.0421489
+        ]
+      }
+    },
+    {
+      "id": "node/9438017617",
+      "etiquetas": {
+        "name": "Hubert H. Humphrey Comprehensive Health Center",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2733301,
+          33.9885411
+        ]
+      }
+    },
+    {
+      "id": "node/9531412551",
+      "etiquetas": {
+        "name": "Skin Code LA",
+        "amenity": "clinic",
+        "healthcare": "doctor"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.300826,
+          34.0759223
+        ]
+      }
+    },
+    {
+      "id": "node/9623216955",
+      "etiquetas": {
+        "name": "Hollywood Sunset Free Clinic",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.275919,
+          34.0870569
+        ]
+      }
+    },
+    {
+      "id": "node/10276438586",
+      "etiquetas": {
+        "name": "Saban Community Clinic",
+        "amenity": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.3215805,
+          34.1018391
+        ]
+      }
+    },
+    {
+      "id": "node/10733752005",
+      "etiquetas": {
+        "name": "Zen Wellness Chiropractic",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.272847,
+          34.1024918
+        ]
+      }
+    },
+    {
+      "id": "node/10733789106",
+      "etiquetas": {
+        "name": "Hyperion Chiropractic",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.273635,
+          34.099045
+        ]
+      }
+    },
+    {
+      "id": "node/10776993106",
+      "etiquetas": {
+        "name": "Country Villa healthcare center",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.269932,
+          34.1083217
+        ]
+      }
+    },
+    {
+      "id": "node/10866447068",
+      "etiquetas": {
+        "name": "Kaiser Foundation Hospital Mental Health Center",
+        "amenity": "hospital",
+        "healthcare": "hospital"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2434019,
+          34.0668973
+        ]
+      }
+    },
+    {
+      "id": "node/11371081878",
+      "etiquetas": {
+        "name": "Montes Medical Group",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.1680491,
+          34.0337572
+        ]
+      }
+    },
+    {
+      "id": "node/11374476050",
+      "etiquetas": {
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2586418,
+          34.0476892
+        ]
+      }
+    },
+    {
+      "id": "node/11795099602",
+      "etiquetas": {
+        "name": "Clínica Médica Familiar",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2996495,
+          34.0688714
+        ]
+      }
+    },
+    {
+      "id": "node/11829790872",
+      "etiquetas": {
+        "name": "Planned Parenthood",
+        "amenity": "clinic",
+        "healthcare": "counselling"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2262338,
+          33.9888013
+        ]
+      }
+    },
+    {
+      "id": "node/11832209937",
+      "etiquetas": {
+        "name": "Reliant Urgent Care",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2249509,
+          33.9889743
+        ]
+      }
+    },
+    {
+      "id": "node/12545765303",
+      "etiquetas": {
+        "name": "New Horizon Hydration",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "no"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2256917,
+          33.9828948
+        ]
+      }
+    },
+    {
+      "id": "node/12559397230",
+      "etiquetas": {
+        "name": "Kaiser Permanente",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2537678,
+          34.0529127
+        ]
+      }
+    },
+    {
+      "id": "node/13068130625",
+      "etiquetas": {
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.184484,
+          34.0185858
+        ]
+      }
+    },
+    {
+      "id": "node/13082852670",
+      "etiquetas": {
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.1921624,
+          34.0250272
+        ]
+      }
+    },
+    {
+      "id": "node/13235470816",
+      "etiquetas": {
+        "name": "Sylvia Mendez Family Wellness Center",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2259677,
+          34.0478945
+        ]
+      }
+    },
+    {
+      "id": "node/13348330932",
+      "etiquetas": {
+        "name": "Solid Primary Care",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.3151748,
+          34.0529129
+        ]
+      }
+    },
+    {
+      "id": "node/13398641160",
+      "etiquetas": {
+        "name": "Time Anti-Aging and Hair Transplant Center",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.3124002,
+          34.0523475
+        ]
+      }
+    },
+    {
+      "id": "node/13406761131",
+      "etiquetas": {
+        "name": "AltaMed",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2436402,
+          34.0610515
+        ]
+      }
+    },
+    {
+      "id": "node/13531932524",
+      "etiquetas": {
+        "name": "COHC Central Occupational Health Center",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.3224162,
+          34.0562934
+        ]
+      }
+    },
+    {
+      "id": "node/13956146184",
+      "etiquetas": {
+        "name": "Awesome Care Medical Clinic",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          -118.2363016,
+          34.0664344
+        ]
+      }
+    },
+    {
+      "id": "relation/6246637",
+      "etiquetas": {
+        "name": "Chalet Sub-Acute Nursing Facility",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2910688,
+              34.0954546
+            ],
+            [
+              -118.2910694,
+              34.0954596
+            ],
+            [
+              -118.2907609,
+              34.0954648
+            ],
+            [
+              -118.2907604,
+              34.095174
+            ],
+            [
+              -118.2906918,
+              34.095174
+            ],
+            [
+              -118.2906919,
+              34.0951864
+            ],
+            [
+              -118.2905038,
+              34.0951856
+            ],
+            [
+              -118.2905028,
+              34.0950526
+            ],
+            [
+              -118.2912536,
+              34.095049
+            ],
+            [
+              -118.2912544,
+              34.0954528
+            ],
+            [
+              -118.2910688,
+              34.0954546
+            ]
+          ],
+          [
+            [
+              -118.2910474,
+              34.0953164
+            ],
+            [
+              -118.291119,
+              34.0953167
+            ],
+            [
+              -118.2911197,
+              34.0951882
+            ],
+            [
+              -118.2910481,
+              34.0951879
+            ],
+            [
+              -118.2910474,
+              34.0953164
+            ]
+          ],
+          [
+            [
+              -118.2908947,
+              34.0953179
+            ],
+            [
+              -118.2909659,
+              34.0953179
+            ],
+            [
+              -118.2909659,
+              34.0951888
+            ],
+            [
+              -118.2908947,
+              34.0951889
+            ],
+            [
+              -118.2908947,
+              34.0953179
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "relation/6335988",
+      "etiquetas": {
+        "name": "Saban Community Clinic - Virgil Family Health Center",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2872423,
+              34.0745636
+            ],
+            [
+              -118.2872426,
+              34.074589
+            ],
+            [
+              -118.287236,
+              34.0745892
+            ],
+            [
+              -118.2872371,
+              34.0746033
+            ],
+            [
+              -118.2873256,
+              34.074603
+            ],
+            [
+              -118.2873279,
+              34.0747081
+            ],
+            [
+              -118.2872882,
+              34.0747093
+            ],
+            [
+              -118.2869492,
+              34.0747129
+            ],
+            [
+              -118.2869509,
+              34.074473
+            ],
+            [
+              -118.287234,
+              34.0744694
+            ],
+            [
+              -118.2872348,
+              34.0745636
+            ],
+            [
+              -118.2872423,
+              34.0745636
+            ]
+          ],
+          [
+            [
+              -118.2870507,
+              34.0746179
+            ],
+            [
+              -118.2871175,
+              34.0746174
+            ],
+            [
+              -118.2871169,
+              34.0745619
+            ],
+            [
+              -118.2870501,
+              34.0745625
+            ],
+            [
+              -118.2870507,
+              34.0746179
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/172998715",
+      "etiquetas": {
+        "name": "Los Angeles General Medical Center",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "yes"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.211281,
+              34.0625272
+            ],
+            [
+              -118.2121244,
+              34.0619812
+            ],
+            [
+              -118.2123986,
+              34.0618041
+            ],
+            [
+              -118.2135176,
+              34.0610836
+            ],
+            [
+              -118.2140017,
+              34.0607682
+            ],
+            [
+              -118.2141559,
+              34.0606401
+            ],
+            [
+              -118.2141426,
+              34.0606119
+            ],
+            [
+              -118.2141451,
+              34.0605827
+            ],
+            [
+              -118.2141633,
+              34.060558
+            ],
+            [
+              -118.2129257,
+              34.0592475
+            ],
+            [
+              -118.2128007,
+              34.0591419
+            ],
+            [
+              -118.2126467,
+              34.0590485
+            ],
+            [
+              -118.2119035,
+              34.058727
+            ],
+            [
+              -118.2103481,
+              34.0580587
+            ],
+            [
+              -118.2103367,
+              34.0580731
+            ],
+            [
+              -118.2102777,
+              34.0580662
+            ],
+            [
+              -118.209495,
+              34.0577212
+            ],
+            [
+              -118.206127,
+              34.0562191
+            ],
+            [
+              -118.2060834,
+              34.0562321
+            ],
+            [
+              -118.2051709,
+              34.0577228
+            ],
+            [
+              -118.2051773,
+              34.0577564
+            ],
+            [
+              -118.2053201,
+              34.0578344
+            ],
+            [
+              -118.2054727,
+              34.0579504
+            ],
+            [
+              -118.2055925,
+              34.0580699
+            ],
+            [
+              -118.205702,
+              34.0582336
+            ],
+            [
+              -118.2057868,
+              34.058459
+            ],
+            [
+              -118.2057883,
+              34.058587
+            ],
+            [
+              -118.2057791,
+              34.0586568
+            ],
+            [
+              -118.2057492,
+              34.0588212
+            ],
+            [
+              -118.2056878,
+              34.0589739
+            ],
+            [
+              -118.2052948,
+              34.0595637
+            ],
+            [
+              -118.2052929,
+              34.0595861
+            ],
+            [
+              -118.2053092,
+              34.059612
+            ],
+            [
+              -118.2074284,
+              34.0605226
+            ],
+            [
+              -118.2079276,
+              34.0607225
+            ],
+            [
+              -118.2085656,
+              34.0609742
+            ],
+            [
+              -118.2086179,
+              34.0609797
+            ],
+            [
+              -118.2089192,
+              34.0610679
+            ],
+            [
+              -118.2089696,
+              34.0611015
+            ],
+            [
+              -118.2095572,
+              34.0613378
+            ],
+            [
+              -118.2098523,
+              34.0614525
+            ],
+            [
+              -118.2100549,
+              34.0615462
+            ],
+            [
+              -118.2102302,
+              34.061632
+            ],
+            [
+              -118.2104342,
+              34.0617562
+            ],
+            [
+              -118.2106002,
+              34.0618799
+            ],
+            [
+              -118.2107661,
+              34.0620158
+            ],
+            [
+              -118.2110516,
+              34.062315
+            ],
+            [
+              -118.2111956,
+              34.0625043
+            ],
+            [
+              -118.2112159,
+              34.0625246
+            ],
+            [
+              -118.2112494,
+              34.0625333
+            ],
+            [
+              -118.211281,
+              34.0625272
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/203432884",
+      "etiquetas": {
+        "name": "White Memorial Medical Center",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "yes"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2191103,
+              34.0486853
+            ],
+            [
+              -118.2191014,
+              34.0486562
+            ],
+            [
+              -118.2187951,
+              34.0484481
+            ],
+            [
+              -118.2184457,
+              34.0482937
+            ],
+            [
+              -118.2179305,
+              34.0480599
+            ],
+            [
+              -118.2173988,
+              34.0478245
+            ],
+            [
+              -118.2169529,
+              34.0476244
+            ],
+            [
+              -118.2168928,
+              34.0476386
+            ],
+            [
+              -118.2162013,
+              34.0487044
+            ],
+            [
+              -118.2157846,
+              34.049363
+            ],
+            [
+              -118.2153698,
+              34.0500018
+            ],
+            [
+              -118.2153936,
+              34.0500599
+            ],
+            [
+              -118.2161897,
+              34.0504237
+            ],
+            [
+              -118.2155857,
+              34.0513572
+            ],
+            [
+              -118.2164292,
+              34.0517393
+            ],
+            [
+              -118.2166883,
+              34.0513759
+            ],
+            [
+              -118.2172363,
+              34.0516202
+            ],
+            [
+              -118.2175878,
+              34.0510174
+            ],
+            [
+              -118.2191103,
+              34.0486853
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/259256120",
+      "etiquetas": {
+        "name": "Comprehensive Community Health Centers",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2049666,
+              34.1212373
+            ],
+            [
+              -118.2049212,
+              34.1214049
+            ],
+            [
+              -118.2049082,
+              34.1214526
+            ],
+            [
+              -118.204776,
+              34.121428
+            ],
+            [
+              -118.2048343,
+              34.1212128
+            ],
+            [
+              -118.2049666,
+              34.1212373
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/299402562",
+      "etiquetas": {
+        "name": "CHA Hollywood Presbyterian Medical Center",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "yes"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2916056,
+              34.0969126
+            ],
+            [
+              -118.2915994,
+              34.0957254
+            ],
+            [
+              -118.2915561,
+              34.0956899
+            ],
+            [
+              -118.2886051,
+              34.0957882
+            ],
+            [
+              -118.2885753,
+              34.0958043
+            ],
+            [
+              -118.2885812,
+              34.0968417
+            ],
+            [
+              -118.2891995,
+              34.0968644
+            ],
+            [
+              -118.2896241,
+              34.0968866
+            ],
+            [
+              -118.2896659,
+              34.0967077
+            ],
+            [
+              -118.2905933,
+              34.0967232
+            ],
+            [
+              -118.2905847,
+              34.096944
+            ],
+            [
+              -118.2915705,
+              34.0969389
+            ],
+            [
+              -118.2916056,
+              34.0969126
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/299402563",
+      "etiquetas": {
+        "name": "Children's Hospital Los Angeles",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "yes"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2916002,
+              34.0980174
+            ],
+            [
+              -118.2916079,
+              34.097365
+            ],
+            [
+              -118.2915992,
+              34.0971057
+            ],
+            [
+              -118.291548,
+              34.097077
+            ],
+            [
+              -118.2912366,
+              34.0970874
+            ],
+            [
+              -118.2912351,
+              34.0970585
+            ],
+            [
+              -118.2910931,
+              34.0970591
+            ],
+            [
+              -118.2905768,
+              34.0970614
+            ],
+            [
+              -118.2905847,
+              34.096944
+            ],
+            [
+              -118.2905933,
+              34.0967232
+            ],
+            [
+              -118.2896659,
+              34.0967077
+            ],
+            [
+              -118.2896241,
+              34.0968866
+            ],
+            [
+              -118.2896021,
+              34.0969809
+            ],
+            [
+              -118.2893215,
+              34.0969688
+            ],
+            [
+              -118.2890696,
+              34.0969837
+            ],
+            [
+              -118.2890686,
+              34.0969348
+            ],
+            [
+              -118.28856,
+              34.0969393
+            ],
+            [
+              -118.2885546,
+              34.0980187
+            ],
+            [
+              -118.2906973,
+              34.0980241
+            ],
+            [
+              -118.2912608,
+              34.0980175
+            ],
+            [
+              -118.2916002,
+              34.0980174
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/398272919",
+      "etiquetas": {
+        "name": "Good Samaritan Hospital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "yes"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2633229,
+              34.0544374
+            ],
+            [
+              -118.265559,
+              34.0554132
+            ],
+            [
+              -118.2658382,
+              34.0549901
+            ],
+            [
+              -118.2675322,
+              34.0557433
+            ],
+            [
+              -118.2677964,
+              34.0553446
+            ],
+            [
+              -118.2660657,
+              34.0545893
+            ],
+            [
+              -118.2661003,
+              34.0545349
+            ],
+            [
+              -118.2665251,
+              34.0538668
+            ],
+            [
+              -118.2633718,
+              34.0524908
+            ],
+            [
+              -118.2629401,
+              34.0530702
+            ],
+            [
+              -118.2643264,
+              34.0537166
+            ],
+            [
+              -118.2638759,
+              34.0544252
+            ],
+            [
+              -118.2637764,
+              34.0543818
+            ],
+            [
+              -118.2634491,
+              34.054239
+            ],
+            [
+              -118.2633229,
+              34.0544374
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/406923892",
+      "etiquetas": {
+        "name": "Engemann Student Health Center",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2885241,
+              34.0252277
+            ],
+            [
+              -118.2885565,
+              34.0252278
+            ],
+            [
+              -118.2885568,
+              34.0251824
+            ],
+            [
+              -118.2885914,
+              34.0251825
+            ],
+            [
+              -118.2885915,
+              34.0251648
+            ],
+            [
+              -118.2886443,
+              34.025165
+            ],
+            [
+              -118.2886443,
+              34.0251692
+            ],
+            [
+              -118.288713,
+              34.0251695
+            ],
+            [
+              -118.2887703,
+              34.0251698
+            ],
+            [
+              -118.2887704,
+              34.0251645
+            ],
+            [
+              -118.2888117,
+              34.0251647
+            ],
+            [
+              -118.2888979,
+              34.0250271
+            ],
+            [
+              -118.2892538,
+              34.0251855
+            ],
+            [
+              -118.2892537,
+              34.0252007
+            ],
+            [
+              -118.2892981,
+              34.025201
+            ],
+            [
+              -118.2892973,
+              34.0253268
+            ],
+            [
+              -118.2892525,
+              34.0253266
+            ],
+            [
+              -118.2892524,
+              34.0253445
+            ],
+            [
+              -118.2887651,
+              34.0253422
+            ],
+            [
+              -118.2887651,
+              34.025346
+            ],
+            [
+              -118.2886588,
+              34.0253455
+            ],
+            [
+              -118.2886588,
+              34.0253479
+            ],
+            [
+              -118.2885393,
+              34.0253473
+            ],
+            [
+              -118.2885395,
+              34.0253112
+            ],
+            [
+              -118.2885236,
+              34.0253112
+            ],
+            [
+              -118.2885241,
+              34.0252277
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/407074454",
+      "etiquetas": {
+        "name": "H. Claude Hudson Comprehensive Health Center",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2742486,
+              34.0251506
+            ],
+            [
+              -118.2739601,
+              34.0250209
+            ],
+            [
+              -118.2739489,
+              34.0250381
+            ],
+            [
+              -118.2738767,
+              34.0250057
+            ],
+            [
+              -118.2738879,
+              34.0249884
+            ],
+            [
+              -118.2735985,
+              34.0248583
+            ],
+            [
+              -118.273897,
+              34.0243982
+            ],
+            [
+              -118.2741576,
+              34.0245154
+            ],
+            [
+              -118.2742139,
+              34.0244286
+            ],
+            [
+              -118.2743435,
+              34.0244868
+            ],
+            [
+              -118.2742864,
+              34.0245747
+            ],
+            [
+              -118.2745493,
+              34.024693
+            ],
+            [
+              -118.2742486,
+              34.0251506
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/409384843",
+      "etiquetas": {
+        "name": "InnovAge Crenshaw",
+        "amenity": "clinic",
+        "healthcare": "nursing_home"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.3295585,
+              34.0213115
+            ],
+            [
+              -118.3293797,
+              34.0212691
+            ],
+            [
+              -118.3295304,
+              34.0208325
+            ],
+            [
+              -118.3297092,
+              34.0208749
+            ],
+            [
+              -118.3295585,
+              34.0213115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/420193417",
+      "etiquetas": {
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2915921,
+              34.0944033
+            ],
+            [
+              -118.2915921,
+              34.0944106
+            ],
+            [
+              -118.2915653,
+              34.0944325
+            ],
+            [
+              -118.2914571,
+              34.0944326
+            ],
+            [
+              -118.2914556,
+              34.0941556
+            ],
+            [
+              -118.2915073,
+              34.0941561
+            ],
+            [
+              -118.2915069,
+              34.0941922
+            ],
+            [
+              -118.2915913,
+              34.0941924
+            ],
+            [
+              -118.2915919,
+              34.0943584
+            ],
+            [
+              -118.2916066,
+              34.0943583
+            ],
+            [
+              -118.2916096,
+              34.0943679
+            ],
+            [
+              -118.2916108,
+              34.0943801
+            ],
+            [
+              -118.2916095,
+              34.0943936
+            ],
+            [
+              -118.2916071,
+              34.0944028
+            ],
+            [
+              -118.2915932,
+              34.0944032
+            ],
+            [
+              -118.2915921,
+              34.0944033
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/421687659",
+      "etiquetas": {
+        "name": "AHF Wellness Center",
+        "amenity": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.3094582,
+              34.1037467
+            ],
+            [
+              -118.3097613,
+              34.1037442
+            ],
+            [
+              -118.3097642,
+              34.103996
+            ],
+            [
+              -118.3094582,
+              34.1037467
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/423254038",
+      "etiquetas": {
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.3306641,
+              34.0995849
+            ],
+            [
+              -118.3306661,
+              34.0996927
+            ],
+            [
+              -118.3304841,
+              34.0996933
+            ],
+            [
+              -118.3304841,
+              34.0996917
+            ],
+            [
+              -118.3304841,
+              34.0995874
+            ],
+            [
+              -118.3306641,
+              34.0995849
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/425993533",
+      "etiquetas": {
+        "name": "VA Clinic",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2386005,
+              34.0521234
+            ],
+            [
+              -118.2388959,
+              34.0523145
+            ],
+            [
+              -118.2389329,
+              34.0523384
+            ],
+            [
+              -118.2385481,
+              34.0527583
+            ],
+            [
+              -118.2382805,
+              34.0525884
+            ],
+            [
+              -118.2383426,
+              34.0525222
+            ],
+            [
+              -118.2382709,
+              34.0524776
+            ],
+            [
+              -118.2382864,
+              34.0524573
+            ],
+            [
+              -118.2382497,
+              34.0524619
+            ],
+            [
+              -118.2382046,
+              34.0524309
+            ],
+            [
+              -118.2381871,
+              34.0524092
+            ],
+            [
+              -118.2381829,
+              34.0523936
+            ],
+            [
+              -118.2382052,
+              34.0515484
+            ],
+            [
+              -118.2382074,
+              34.051532
+            ],
+            [
+              -118.238215,
+              34.0515167
+            ],
+            [
+              -118.2382281,
+              34.0515014
+            ],
+            [
+              -118.2382416,
+              34.0514934
+            ],
+            [
+              -118.2382637,
+              34.0514855
+            ],
+            [
+              -118.2382841,
+              34.0514833
+            ],
+            [
+              -118.2383079,
+              34.0514852
+            ],
+            [
+              -118.2383285,
+              34.0514938
+            ],
+            [
+              -118.2388083,
+              34.0518994
+            ],
+            [
+              -118.2386005,
+              34.0521234
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/425993594",
+      "etiquetas": {
+        "name": "Addiction Rehab Los Angeles",
+        "amenity": "hospital",
+        "healthcare": "hospital"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2455722,
+              34.0534217
+            ],
+            [
+              -118.2455596,
+              34.0534142
+            ],
+            [
+              -118.2455394,
+              34.0534352
+            ],
+            [
+              -118.2451296,
+              34.053175
+            ],
+            [
+              -118.2451524,
+              34.0531506
+            ],
+            [
+              -118.2451381,
+              34.0531413
+            ],
+            [
+              -118.2455811,
+              34.0526723
+            ],
+            [
+              -118.2460082,
+              34.0529498
+            ],
+            [
+              -118.2455722,
+              34.0534217
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/426619670",
+      "etiquetas": {
+        "name": "Da Vita Carabello Dialysis",
+        "amenity": "clinic",
+        "healthcare": "dialysis"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2556426,
+              34.027034
+            ],
+            [
+              -118.2556927,
+              34.0270573
+            ],
+            [
+              -118.2556889,
+              34.0270627
+            ],
+            [
+              -118.2557409,
+              34.0270869
+            ],
+            [
+              -118.255697,
+              34.0271522
+            ],
+            [
+              -118.2556455,
+              34.0271282
+            ],
+            [
+              -118.2555803,
+              34.027225
+            ],
+            [
+              -118.2555402,
+              34.0272063
+            ],
+            [
+              -118.2554703,
+              34.02731
+            ],
+            [
+              -118.2554632,
+              34.027307
+            ],
+            [
+              -118.2554369,
+              34.0273468
+            ],
+            [
+              -118.2552946,
+              34.0272804
+            ],
+            [
+              -118.2555033,
+              34.0269692
+            ],
+            [
+              -118.2556426,
+              34.027034
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/426621517",
+      "etiquetas": {
+        "name": "Samaritana Medical",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2643175,
+              34.0296159
+            ],
+            [
+              -118.2647313,
+              34.0297865
+            ],
+            [
+              -118.2646423,
+              34.0299226
+            ],
+            [
+              -118.2646163,
+              34.0299695
+            ],
+            [
+              -118.2643856,
+              34.0298657
+            ],
+            [
+              -118.2643778,
+              34.0298874
+            ],
+            [
+              -118.2645691,
+              34.0299748
+            ],
+            [
+              -118.2644534,
+              34.0301511
+            ],
+            [
+              -118.2644744,
+              34.0301607
+            ],
+            [
+              -118.2643944,
+              34.0302939
+            ],
+            [
+              -118.2639942,
+              34.0301234
+            ],
+            [
+              -118.2643175,
+              34.0296159
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/426621716",
+      "etiquetas": {
+        "name": "Clinica",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2643944,
+              34.0302939
+            ],
+            [
+              -118.2641694,
+              34.0306625
+            ],
+            [
+              -118.2637794,
+              34.0304866
+            ],
+            [
+              -118.2639942,
+              34.0301234
+            ],
+            [
+              -118.2643944,
+              34.0302939
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/428383276",
+      "etiquetas": {
+        "name": "USC-Eisner Family Medicine Center at California Hospital",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.265382,
+              34.0369239
+            ],
+            [
+              -118.2653641,
+              34.0369387
+            ],
+            [
+              -118.2653424,
+              34.0369507
+            ],
+            [
+              -118.2653272,
+              34.0369572
+            ],
+            [
+              -118.265305,
+              34.036963
+            ],
+            [
+              -118.265266,
+              34.0370192
+            ],
+            [
+              -118.2651103,
+              34.0369115
+            ],
+            [
+              -118.2651029,
+              34.0369205
+            ],
+            [
+              -118.2650932,
+              34.036915
+            ],
+            [
+              -118.2650792,
+              34.0369122
+            ],
+            [
+              -118.2650702,
+              34.0369095
+            ],
+            [
+              -118.2650608,
+              34.0369039
+            ],
+            [
+              -118.2650544,
+              34.0368978
+            ],
+            [
+              -118.26505,
+              34.0368901
+            ],
+            [
+              -118.2650394,
+              34.0368844
+            ],
+            [
+              -118.2650471,
+              34.0368745
+            ],
+            [
+              -118.2650152,
+              34.0368573
+            ],
+            [
+              -118.2650084,
+              34.0368662
+            ],
+            [
+              -118.264997,
+              34.03686
+            ],
+            [
+              -118.264989,
+              34.03686
+            ],
+            [
+              -118.2649792,
+              34.0368569
+            ],
+            [
+              -118.2649698,
+              34.0368527
+            ],
+            [
+              -118.2649644,
+              34.0368489
+            ],
+            [
+              -118.2649584,
+              34.0368426
+            ],
+            [
+              -118.2649542,
+              34.036836
+            ],
+            [
+              -118.2649436,
+              34.0368298
+            ],
+            [
+              -118.2649513,
+              34.0368207
+            ],
+            [
+              -118.2649207,
+              34.0368028
+            ],
+            [
+              -118.2649129,
+              34.0368122
+            ],
+            [
+              -118.264902,
+              34.0368058
+            ],
+            [
+              -118.2648848,
+              34.0368036
+            ],
+            [
+              -118.2648675,
+              34.0367944
+            ],
+            [
+              -118.2648614,
+              34.0367876
+            ],
+            [
+              -118.2648581,
+              34.0367817
+            ],
+            [
+              -118.2648472,
+              34.0367755
+            ],
+            [
+              -118.2648543,
+              34.0367669
+            ],
+            [
+              -118.264817,
+              34.0367453
+            ],
+            [
+              -118.2648028,
+              34.0367623
+            ],
+            [
+              -118.2647357,
+              34.0367239
+            ],
+            [
+              -118.2649533,
+              34.0364546
+            ],
+            [
+              -118.2654807,
+              34.0367539
+            ],
+            [
+              -118.2654272,
+              34.0368296
+            ],
+            [
+              -118.265421,
+              34.0368674
+            ],
+            [
+              -118.2654113,
+              34.0368896
+            ],
+            [
+              -118.2654015,
+              34.0368866
+            ],
+            [
+              -118.2653924,
+              34.0369003
+            ],
+            [
+              -118.2653746,
+              34.0369177
+            ],
+            [
+              -118.2653783,
+              34.0369208
+            ],
+            [
+              -118.265382,
+              34.0369239
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/428521316",
+      "etiquetas": {
+        "name": "Jung Medical Center",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.315039,
+              34.0528421
+            ],
+            [
+              -118.3150204,
+              34.0528209
+            ],
+            [
+              -118.3151307,
+              34.0527566
+            ],
+            [
+              -118.3154162,
+              34.0530786
+            ],
+            [
+              -118.315404,
+              34.053086
+            ],
+            [
+              -118.3154025,
+              34.0530843
+            ],
+            [
+              -118.3153003,
+              34.0531462
+            ],
+            [
+              -118.3149915,
+              34.0528709
+            ],
+            [
+              -118.315039,
+              34.0528421
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/428955264",
+      "etiquetas": {
+        "name": "LA-USC Health Care Consultation Center II",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2028333,
+              34.0628004
+            ],
+            [
+              -118.2027779,
+              34.0629655
+            ],
+            [
+              -118.2027706,
+              34.0629638
+            ],
+            [
+              -118.2027673,
+              34.0629738
+            ],
+            [
+              -118.2027547,
+              34.0629736
+            ],
+            [
+              -118.2027542,
+              34.0629794
+            ],
+            [
+              -118.2024144,
+              34.0629679
+            ],
+            [
+              -118.2024245,
+              34.0627538
+            ],
+            [
+              -118.2023607,
+              34.0626939
+            ],
+            [
+              -118.2023666,
+              34.0625761
+            ],
+            [
+              -118.2024286,
+              34.0625785
+            ],
+            [
+              -118.20245,
+              34.0621793
+            ],
+            [
+              -118.2025379,
+              34.0622558
+            ],
+            [
+              -118.2025378,
+              34.0622608
+            ],
+            [
+              -118.2026213,
+              34.0622635
+            ],
+            [
+              -118.2026198,
+              34.0622956
+            ],
+            [
+              -118.2029106,
+              34.062305
+            ],
+            [
+              -118.2029121,
+              34.0622723
+            ],
+            [
+              -118.2030101,
+              34.0622754
+            ],
+            [
+              -118.2029531,
+              34.0624406
+            ],
+            [
+              -118.2029311,
+              34.0624392
+            ],
+            [
+              -118.2029276,
+              34.0625211
+            ],
+            [
+              -118.2029031,
+              34.0625203
+            ],
+            [
+              -118.2028995,
+              34.0626031
+            ],
+            [
+              -118.2028772,
+              34.0626025
+            ],
+            [
+              -118.2028737,
+              34.0626851
+            ],
+            [
+              -118.2028493,
+              34.0626844
+            ],
+            [
+              -118.2028459,
+              34.062763
+            ],
+            [
+              -118.2028333,
+              34.0628004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/428955289",
+      "etiquetas": {
+        "name": "Outpatient Clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2075662,
+              34.0586521
+            ],
+            [
+              -118.2075024,
+              34.0587528
+            ],
+            [
+              -118.207528,
+              34.0587639
+            ],
+            [
+              -118.2074961,
+              34.0588141
+            ],
+            [
+              -118.2074713,
+              34.0588033
+            ],
+            [
+              -118.2074076,
+              34.0589038
+            ],
+            [
+              -118.2073506,
+              34.058879
+            ],
+            [
+              -118.2073192,
+              34.0589285
+            ],
+            [
+              -118.2071178,
+              34.0588408
+            ],
+            [
+              -118.2071494,
+              34.058791
+            ],
+            [
+              -118.2069867,
+              34.0587202
+            ],
+            [
+              -118.2066477,
+              34.0585727
+            ],
+            [
+              -118.2066245,
+              34.0586101
+            ],
+            [
+              -118.2066172,
+              34.0586209
+            ],
+            [
+              -118.2065551,
+              34.0585961
+            ],
+            [
+              -118.206276,
+              34.0584726
+            ],
+            [
+              -118.2062213,
+              34.0584486
+            ],
+            [
+              -118.2062526,
+              34.0583992
+            ],
+            [
+              -118.2062261,
+              34.0583877
+            ],
+            [
+              -118.2062899,
+              34.058287
+            ],
+            [
+              -118.206263,
+              34.0582753
+            ],
+            [
+              -118.206295,
+              34.0582248
+            ],
+            [
+              -118.2063219,
+              34.0582365
+            ],
+            [
+              -118.2063852,
+              34.0581367
+            ],
+            [
+              -118.206886,
+              34.0583546
+            ],
+            [
+              -118.2069107,
+              34.0583157
+            ],
+            [
+              -118.2070868,
+              34.0583924
+            ],
+            [
+              -118.2070614,
+              34.0584324
+            ],
+            [
+              -118.207145,
+              34.0584688
+            ],
+            [
+              -118.2075662,
+              34.0586521
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/428955320",
+      "etiquetas": {
+        "name": "USC Norris Cancer Hospital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "no"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.205084,
+              34.0616382
+            ],
+            [
+              -118.205118,
+              34.0615806
+            ],
+            [
+              -118.2050022,
+              34.0615311
+            ],
+            [
+              -118.2049024,
+              34.0616859
+            ],
+            [
+              -118.2047505,
+              34.0616209
+            ],
+            [
+              -118.2047952,
+              34.0615483
+            ],
+            [
+              -118.2046876,
+              34.0615014
+            ],
+            [
+              -118.204731,
+              34.0614317
+            ],
+            [
+              -118.2047546,
+              34.0614438
+            ],
+            [
+              -118.2047659,
+              34.0614255
+            ],
+            [
+              -118.2044519,
+              34.0612923
+            ],
+            [
+              -118.2045725,
+              34.0611
+            ],
+            [
+              -118.2048576,
+              34.0612238
+            ],
+            [
+              -118.2048922,
+              34.0611686
+            ],
+            [
+              -118.2049533,
+              34.0611951
+            ],
+            [
+              -118.2049177,
+              34.0612519
+            ],
+            [
+              -118.2050358,
+              34.0613032
+            ],
+            [
+              -118.2051228,
+              34.0612715
+            ],
+            [
+              -118.2052081,
+              34.0613064
+            ],
+            [
+              -118.2051392,
+              34.061418
+            ],
+            [
+              -118.2051928,
+              34.0614426
+            ],
+            [
+              -118.2052363,
+              34.0613784
+            ],
+            [
+              -118.205269,
+              34.0613914
+            ],
+            [
+              -118.2053116,
+              34.0613298
+            ],
+            [
+              -118.2053624,
+              34.0613506
+            ],
+            [
+              -118.2053597,
+              34.0613552
+            ],
+            [
+              -118.2054195,
+              34.0613797
+            ],
+            [
+              -118.2054326,
+              34.0613575
+            ],
+            [
+              -118.2056825,
+              34.0614596
+            ],
+            [
+              -118.2056672,
+              34.0614855
+            ],
+            [
+              -118.2057911,
+              34.0615361
+            ],
+            [
+              -118.2057099,
+              34.0616965
+            ],
+            [
+              -118.2056539,
+              34.0616724
+            ],
+            [
+              -118.2056461,
+              34.061685
+            ],
+            [
+              -118.2056562,
+              34.0616893
+            ],
+            [
+              -118.205611,
+              34.061762
+            ],
+            [
+              -118.2055197,
+              34.0617395
+            ],
+            [
+              -118.2052329,
+              34.0616726
+            ],
+            [
+              -118.205084,
+              34.0616382
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/428955356",
+      "etiquetas": {
+        "name": "USC Kidney Center",
+        "amenity": "clinic",
+        "healthcare": "dialysis"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.1986751,
+              34.0624046
+            ],
+            [
+              -118.1987436,
+              34.0622688
+            ],
+            [
+              -118.1987367,
+              34.0622664
+            ],
+            [
+              -118.198837,
+              34.0620675
+            ],
+            [
+              -118.1988416,
+              34.0620691
+            ],
+            [
+              -118.1988497,
+              34.0620531
+            ],
+            [
+              -118.1988572,
+              34.0620557
+            ],
+            [
+              -118.1988625,
+              34.0620452
+            ],
+            [
+              -118.1989031,
+              34.0620595
+            ],
+            [
+              -118.1988982,
+              34.0620692
+            ],
+            [
+              -118.1989912,
+              34.0621017
+            ],
+            [
+              -118.1989803,
+              34.0621232
+            ],
+            [
+              -118.1990994,
+              34.0621648
+            ],
+            [
+              -118.1990969,
+              34.0621697
+            ],
+            [
+              -118.1991184,
+              34.0621772
+            ],
+            [
+              -118.1990892,
+              34.062235
+            ],
+            [
+              -118.1991094,
+              34.0622421
+            ],
+            [
+              -118.1989968,
+              34.0624653
+            ],
+            [
+              -118.1990143,
+              34.0624999
+            ],
+            [
+              -118.1990224,
+              34.0624971
+            ],
+            [
+              -118.1990286,
+              34.0625093
+            ],
+            [
+              -118.1990208,
+              34.062512
+            ],
+            [
+              -118.1990302,
+              34.0625306
+            ],
+            [
+              -118.1989926,
+              34.0625438
+            ],
+            [
+              -118.1989845,
+              34.0625278
+            ],
+            [
+              -118.1989795,
+              34.0625296
+            ],
+            [
+              -118.1989722,
+              34.0625152
+            ],
+            [
+              -118.1989771,
+              34.0625135
+            ],
+            [
+              -118.198962,
+              34.0624837
+            ],
+            [
+              -118.1989676,
+              34.06248
+            ],
+            [
+              -118.1989742,
+              34.0624706
+            ],
+            [
+              -118.1989177,
+              34.0624894
+            ],
+            [
+              -118.1986751,
+              34.0624046
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/428955530",
+      "etiquetas": {
+        "name": "Rand Shrader Clinic (C)",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2107297,
+              34.0628249
+            ],
+            [
+              -118.2107519,
+              34.0628486
+            ],
+            [
+              -118.2107228,
+              34.0628674
+            ],
+            [
+              -118.2107013,
+              34.0628445
+            ],
+            [
+              -118.2106374,
+              34.0628856
+            ],
+            [
+              -118.2105646,
+              34.0628079
+            ],
+            [
+              -118.2105027,
+              34.0628476
+            ],
+            [
+              -118.2104284,
+              34.0627682
+            ],
+            [
+              -118.2105216,
+              34.0627083
+            ],
+            [
+              -118.2104975,
+              34.0626825
+            ],
+            [
+              -118.2105611,
+              34.0626417
+            ],
+            [
+              -118.2105846,
+              34.0626667
+            ],
+            [
+              -118.2107076,
+              34.0625877
+            ],
+            [
+              -118.2106836,
+              34.0625622
+            ],
+            [
+              -118.2107763,
+              34.0625027
+            ],
+            [
+              -118.2109472,
+              34.0626852
+            ],
+            [
+              -118.2107297,
+              34.0628249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/429311300",
+      "etiquetas": {
+        "name": "Medical Clinic",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.1882038,
+              34.033609
+            ],
+            [
+              -118.1882039,
+              34.0335174
+            ],
+            [
+              -118.1883181,
+              34.0335175
+            ],
+            [
+              -118.1883935,
+              34.0335175
+            ],
+            [
+              -118.1883933,
+              34.0336091
+            ],
+            [
+              -118.1882038,
+              34.033609
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/429322575",
+      "etiquetas": {
+        "name": "L.A. Urgent Care & Occupational Medicine",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2395379,
+              34.0054772
+            ],
+            [
+              -118.239453,
+              34.0054756
+            ],
+            [
+              -118.2394406,
+              34.005295
+            ],
+            [
+              -118.2394837,
+              34.0052898
+            ],
+            [
+              -118.2394834,
+              34.0052796
+            ],
+            [
+              -118.2395113,
+              34.0052791
+            ],
+            [
+              -118.2395116,
+              34.005289
+            ],
+            [
+              -118.2395383,
+              34.0052885
+            ],
+            [
+              -118.2395379,
+              34.0054772
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/440320271",
+      "etiquetas": {
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.1622968,
+              34.0338193
+            ],
+            [
+              -118.1622969,
+              34.0338162
+            ],
+            [
+              -118.1622385,
+              34.0338161
+            ],
+            [
+              -118.1622385,
+              34.0338197
+            ],
+            [
+              -118.1621692,
+              34.0338196
+            ],
+            [
+              -118.1621693,
+              34.0337951
+            ],
+            [
+              -118.1621725,
+              34.0337951
+            ],
+            [
+              -118.1621904,
+              34.0337527
+            ],
+            [
+              -118.1621898,
+              34.0337359
+            ],
+            [
+              -118.1622256,
+              34.0337351
+            ],
+            [
+              -118.1622234,
+              34.0336715
+            ],
+            [
+              -118.1622145,
+              34.0336717
+            ],
+            [
+              -118.1622674,
+              34.0335494
+            ],
+            [
+              -118.162334,
+              34.0335488
+            ],
+            [
+              -118.162334,
+              34.0335457
+            ],
+            [
+              -118.1623488,
+              34.0335456
+            ],
+            [
+              -118.1623522,
+              34.0338193
+            ],
+            [
+              -118.1622968,
+              34.0338193
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/440811341",
+      "etiquetas": {
+        "name": "Clinica Juan Pablo Medical Group",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.1869919,
+              34.0238193
+            ],
+            [
+              -118.1869135,
+              34.0238191
+            ],
+            [
+              -118.1868689,
+              34.023819
+            ],
+            [
+              -118.1868695,
+              34.023668
+            ],
+            [
+              -118.1868717,
+              34.023654
+            ],
+            [
+              -118.1869658,
+              34.0236538
+            ],
+            [
+              -118.1869939,
+              34.0236538
+            ],
+            [
+              -118.1869939,
+              34.0236683
+            ],
+            [
+              -118.1869906,
+              34.0236683
+            ],
+            [
+              -118.1869906,
+              34.0236832
+            ],
+            [
+              -118.1869919,
+              34.0238193
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/440827523",
+      "etiquetas": {
+        "name": "Kaiser Permanente East Los Angeles Medical Offices",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.1551172,
+              34.0336102
+            ],
+            [
+              -118.1551056,
+              34.0336103
+            ],
+            [
+              -118.1551104,
+              34.0339372
+            ],
+            [
+              -118.1551233,
+              34.0339371
+            ],
+            [
+              -118.1551238,
+              34.0339701
+            ],
+            [
+              -118.155044,
+              34.0339709
+            ],
+            [
+              -118.1550437,
+              34.0339473
+            ],
+            [
+              -118.1547938,
+              34.0339498
+            ],
+            [
+              -118.154793,
+              34.0338891
+            ],
+            [
+              -118.1547728,
+              34.0338893
+            ],
+            [
+              -118.1547063,
+              34.03389
+            ],
+            [
+              -118.1547072,
+              34.0339533
+            ],
+            [
+              -118.1547007,
+              34.0339534
+            ],
+            [
+              -118.1547006,
+              34.0339507
+            ],
+            [
+              -118.1544583,
+              34.0339531
+            ],
+            [
+              -118.1544586,
+              34.0339766
+            ],
+            [
+              -118.1543801,
+              34.0339774
+            ],
+            [
+              -118.1543796,
+              34.0339458
+            ],
+            [
+              -118.1543899,
+              34.0339457
+            ],
+            [
+              -118.1543851,
+              34.0336184
+            ],
+            [
+              -118.1543743,
+              34.0336186
+            ],
+            [
+              -118.1543738,
+              34.0335861
+            ],
+            [
+              -118.1544528,
+              34.0335852
+            ],
+            [
+              -118.1544531,
+              34.0336089
+            ],
+            [
+              -118.1546934,
+              34.0336064
+            ],
+            [
+              -118.1546934,
+              34.0336044
+            ],
+            [
+              -118.1547018,
+              34.0336043
+            ],
+            [
+              -118.1547026,
+              34.0336542
+            ],
+            [
+              -118.1547896,
+              34.0336533
+            ],
+            [
+              -118.1547889,
+              34.0336047
+            ],
+            [
+              -118.1550372,
+              34.0336022
+            ],
+            [
+              -118.1550369,
+              34.0335786
+            ],
+            [
+              -118.1551168,
+              34.0335778
+            ],
+            [
+              -118.1551172,
+              34.0336102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/442117665",
+      "etiquetas": {
+        "name": "Kaiser Permanente Los Angeles Medical Center",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "yes"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2919435,
+              34.0990178
+            ],
+            [
+              -118.2919427,
+              34.098304
+            ],
+            [
+              -118.2923711,
+              34.0983007
+            ],
+            [
+              -118.2923411,
+              34.0980187
+            ],
+            [
+              -118.2919926,
+              34.0980235
+            ],
+            [
+              -118.2919386,
+              34.0979801
+            ],
+            [
+              -118.2919413,
+              34.097492
+            ],
+            [
+              -118.2927965,
+              34.0974856
+            ],
+            [
+              -118.2929964,
+              34.0975793
+            ],
+            [
+              -118.2929938,
+              34.097501
+            ],
+            [
+              -118.2930107,
+              34.0975007
+            ],
+            [
+              -118.2930589,
+              34.0975006
+            ],
+            [
+              -118.2930605,
+              34.0974493
+            ],
+            [
+              -118.2937844,
+              34.0974468
+            ],
+            [
+              -118.2937858,
+              34.0974936
+            ],
+            [
+              -118.2938528,
+              34.097495
+            ],
+            [
+              -118.2938558,
+              34.098007
+            ],
+            [
+              -118.2934965,
+              34.0980056
+            ],
+            [
+              -118.2934971,
+              34.0982944
+            ],
+            [
+              -118.2959681,
+              34.0982887
+            ],
+            [
+              -118.2962548,
+              34.0982824
+            ],
+            [
+              -118.2962541,
+              34.098007
+            ],
+            [
+              -118.296246,
+              34.0975477
+            ],
+            [
+              -118.2971061,
+              34.0975548
+            ],
+            [
+              -118.2973347,
+              34.097528
+            ],
+            [
+              -118.2973398,
+              34.0973713
+            ],
+            [
+              -118.2973385,
+              34.0972359
+            ],
+            [
+              -118.2977391,
+              34.0972334
+            ],
+            [
+              -118.2982417,
+              34.097232
+            ],
+            [
+              -118.2982501,
+              34.0979544
+            ],
+            [
+              -118.2981885,
+              34.098005
+            ],
+            [
+              -118.2971123,
+              34.0980044
+            ],
+            [
+              -118.296792,
+              34.0980079
+            ],
+            [
+              -118.2967919,
+              34.0982796
+            ],
+            [
+              -118.2967959,
+              34.0987224
+            ],
+            [
+              -118.2971566,
+              34.0987213
+            ],
+            [
+              -118.2971549,
+              34.099822
+            ],
+            [
+              -118.2967035,
+              34.0998247
+            ],
+            [
+              -118.2967031,
+              34.0999546
+            ],
+            [
+              -118.2962706,
+              34.0999559
+            ],
+            [
+              -118.2962678,
+              34.0991661
+            ],
+            [
+              -118.2947179,
+              34.0991785
+            ],
+            [
+              -118.2932175,
+              34.0991767
+            ],
+            [
+              -118.2929995,
+              34.0991805
+            ],
+            [
+              -118.2919444,
+              34.0991815
+            ],
+            [
+              -118.2919435,
+              34.0990178
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/464183836",
+      "etiquetas": {
+        "name": "Community Hospital of Huntington Park",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "yes"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2232222,
+              33.9893171
+            ],
+            [
+              -118.2232259,
+              33.9901151
+            ],
+            [
+              -118.2245362,
+              33.990111
+            ],
+            [
+              -118.2245325,
+              33.989313
+            ],
+            [
+              -118.2232222,
+              33.9893171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/574228538",
+      "etiquetas": {
+        "name": "Southern California Hospital Hollywood",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "no"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.3247441,
+              34.0962858
+            ],
+            [
+              -118.3247441,
+              34.0966423
+            ],
+            [
+              -118.3247334,
+              34.0966768
+            ],
+            [
+              -118.3247374,
+              34.0969933
+            ],
+            [
+              -118.3253127,
+              34.0969788
+            ],
+            [
+              -118.3253788,
+              34.0970163
+            ],
+            [
+              -118.3259109,
+              34.0970033
+            ],
+            [
+              -118.3259015,
+              34.096639
+            ],
+            [
+              -118.3259028,
+              34.0962692
+            ],
+            [
+              -118.3254924,
+              34.0962814
+            ],
+            [
+              -118.3247441,
+              34.0962858
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/574464500",
+      "etiquetas": {
+        "name": "California Hospital Medical Center",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "yes"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2660178,
+              34.0365692
+            ],
+            [
+              -118.2659622,
+              34.0365898
+            ],
+            [
+              -118.2658287,
+              34.0368318
+            ],
+            [
+              -118.265354,
+              34.0375805
+            ],
+            [
+              -118.2652688,
+              34.0376244
+            ],
+            [
+              -118.2648772,
+              34.0382323
+            ],
+            [
+              -118.2660359,
+              34.038818
+            ],
+            [
+              -118.2671276,
+              34.0370643
+            ],
+            [
+              -118.2660178,
+              34.0365692
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/574492275",
+      "etiquetas": {
+        "name": "L.A. Downtown Medical Center - Downtown Campus",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "no"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2643998,
+              34.0692404
+            ],
+            [
+              -118.2632679,
+              34.0688805
+            ],
+            [
+              -118.2630533,
+              34.0691204
+            ],
+            [
+              -118.2628495,
+              34.0696048
+            ],
+            [
+              -118.262842,
+              34.0697291
+            ],
+            [
+              -118.2628957,
+              34.0698562
+            ],
+            [
+              -118.2629622,
+              34.0699158
+            ],
+            [
+              -118.2631415,
+              34.0700198
+            ],
+            [
+              -118.2637715,
+              34.0702642
+            ],
+            [
+              -118.2643998,
+              34.0692404
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/574583421",
+      "etiquetas": {
+        "name": "Gateways Hospital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "no"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2575411,
+              34.0848306
+            ],
+            [
+              -118.256616,
+              34.0844164
+            ],
+            [
+              -118.2562539,
+              34.0850762
+            ],
+            [
+              -118.2560071,
+              34.0857226
+            ],
+            [
+              -118.2561815,
+              34.0857937
+            ],
+            [
+              -118.2563585,
+              34.0858359
+            ],
+            [
+              -118.2564631,
+              34.0859181
+            ],
+            [
+              -118.256498,
+              34.0860047
+            ],
+            [
+              -118.2568249,
+              34.0861431
+            ],
+            [
+              -118.2575411,
+              34.0848306
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/574903704",
+      "etiquetas": {
+        "name": "Keck Hospital of USC",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "no"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2008126,
+              34.0633034
+            ],
+            [
+              -118.2008877,
+              34.062148
+            ],
+            [
+              -118.2005766,
+              34.0618702
+            ],
+            [
+              -118.2005578,
+              34.0616969
+            ],
+            [
+              -118.2006276,
+              34.061317
+            ],
+            [
+              -118.2007295,
+              34.0612103
+            ],
+            [
+              -118.200916,
+              34.0610844
+            ],
+            [
+              -118.2012814,
+              34.0613569
+            ],
+            [
+              -118.2015458,
+              34.0613702
+            ],
+            [
+              -118.2032947,
+              34.0613614
+            ],
+            [
+              -118.203342,
+              34.0613881
+            ],
+            [
+              -118.2033527,
+              34.0614414
+            ],
+            [
+              -118.2033393,
+              34.0615081
+            ],
+            [
+              -118.2027251,
+              34.063319
+            ],
+            [
+              -118.2026768,
+              34.0633545
+            ],
+            [
+              -118.202599,
+              34.0633568
+            ],
+            [
+              -118.2018347,
+              34.0633302
+            ],
+            [
+              -118.2008126,
+              34.0633034
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/587066427",
+      "etiquetas": {
+        "name": "East Los Angeles Doctors Hospital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "yes"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.1838493,
+              34.0228638
+            ],
+            [
+              -118.183894,
+              34.0228653
+            ],
+            [
+              -118.1839085,
+              34.0228658
+            ],
+            [
+              -118.1841,
+              34.0228655
+            ],
+            [
+              -118.1841,
+              34.0228416
+            ],
+            [
+              -118.1841406,
+              34.0228415
+            ],
+            [
+              -118.1841406,
+              34.0228653
+            ],
+            [
+              -118.1848516,
+              34.0228642
+            ],
+            [
+              -118.184894,
+              34.0228632
+            ],
+            [
+              -118.184894,
+              34.0232122
+            ],
+            [
+              -118.1848939,
+              34.0233692
+            ],
+            [
+              -118.1848939,
+              34.0234484
+            ],
+            [
+              -118.1848939,
+              34.0235588
+            ],
+            [
+              -118.1848939,
+              34.0236006
+            ],
+            [
+              -118.184895,
+              34.023774
+            ],
+            [
+              -118.1848957,
+              34.0237819
+            ],
+            [
+              -118.1848882,
+              34.0237979
+            ],
+            [
+              -118.1848829,
+              34.0238047
+            ],
+            [
+              -118.1848686,
+              34.0238151
+            ],
+            [
+              -118.184853,
+              34.0238204
+            ],
+            [
+              -118.1848448,
+              34.0238222
+            ],
+            [
+              -118.1846963,
+              34.0238225
+            ],
+            [
+              -118.1846963,
+              34.0238248
+            ],
+            [
+              -118.1842803,
+              34.0238256
+            ],
+            [
+              -118.1842803,
+              34.0238365
+            ],
+            [
+              -118.1842529,
+              34.0238366
+            ],
+            [
+              -118.1842528,
+              34.023825
+            ],
+            [
+              -118.1842313,
+              34.023825
+            ],
+            [
+              -118.1842313,
+              34.0238359
+            ],
+            [
+              -118.1842024,
+              34.0238359
+            ],
+            [
+              -118.1842024,
+              34.0238251
+            ],
+            [
+              -118.1841536,
+              34.0238252
+            ],
+            [
+              -118.1841048,
+              34.0238253
+            ],
+            [
+              -118.1841049,
+              34.0238373
+            ],
+            [
+              -118.1840767,
+              34.0238373
+            ],
+            [
+              -118.1840767,
+              34.023826
+            ],
+            [
+              -118.1840548,
+              34.0238261
+            ],
+            [
+              -118.1840548,
+              34.023837
+            ],
+            [
+              -118.1840309,
+              34.023837
+            ],
+            [
+              -118.1840309,
+              34.0238394
+            ],
+            [
+              -118.183972,
+              34.0238395
+            ],
+            [
+              -118.183972,
+              34.023826
+            ],
+            [
+              -118.183911,
+              34.0238262
+            ],
+            [
+              -118.1838565,
+              34.0237816
+            ],
+            [
+              -118.1838553,
+              34.0234547
+            ],
+            [
+              -118.1838552,
+              34.0234334
+            ],
+            [
+              -118.1838545,
+              34.0233283
+            ],
+            [
+              -118.1838554,
+              34.0232784
+            ],
+            [
+              -118.1838563,
+              34.0232326
+            ],
+            [
+              -118.1838558,
+              34.0232063
+            ],
+            [
+              -118.1838549,
+              34.023158
+            ],
+            [
+              -118.1838535,
+              34.0230874
+            ],
+            [
+              -118.1838516,
+              34.0229868
+            ],
+            [
+              -118.1838503,
+              34.0229167
+            ],
+            [
+              -118.1838493,
+              34.0228638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/670261658",
+      "etiquetas": {
+        "amenity": "hospital",
+        "healthcare": "hospital"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.310082,
+              34.0036314
+            ],
+            [
+              -118.3100801,
+              34.0032713
+            ],
+            [
+              -118.3095502,
+              34.0032734
+            ],
+            [
+              -118.3095524,
+              34.0036355
+            ],
+            [
+              -118.310082,
+              34.0036314
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/747954073",
+      "etiquetas": {
+        "name": "St. John's Well Child and Family Center - Warner Traynham Clinic",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2719865,
+              34.0294812
+            ],
+            [
+              -118.2719505,
+              34.0294639
+            ],
+            [
+              -118.2719363,
+              34.0294875
+            ],
+            [
+              -118.2719524,
+              34.0294961
+            ],
+            [
+              -118.2719176,
+              34.0295604
+            ],
+            [
+              -118.2719143,
+              34.0295661
+            ],
+            [
+              -118.2719537,
+              34.0295835
+            ],
+            [
+              -118.2719894,
+              34.0295276
+            ],
+            [
+              -118.271996,
+              34.0295048
+            ],
+            [
+              -118.2719799,
+              34.0294961
+            ],
+            [
+              -118.2719865,
+              34.0294812
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/874498908",
+      "etiquetas": {
+        "name": "Cedars-Sinai Urgent Care",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2872854,
+              34.1063412
+            ],
+            [
+              -118.286891,
+              34.1063463
+            ],
+            [
+              -118.2868865,
+              34.1061112
+            ],
+            [
+              -118.287281,
+              34.1061061
+            ],
+            [
+              -118.2872854,
+              34.1063412
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/951238266",
+      "etiquetas": {
+        "name": "Barlow Respiratory Hospital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "emergency": "no"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.248669,
+              34.0770853
+            ],
+            [
+              -118.2483725,
+              34.0769639
+            ],
+            [
+              -118.2478995,
+              34.0767704
+            ],
+            [
+              -118.2476025,
+              34.0766281
+            ],
+            [
+              -118.247115,
+              34.0763944
+            ],
+            [
+              -118.2469132,
+              34.0762227
+            ],
+            [
+              -118.2467796,
+              34.0761203
+            ],
+            [
+              -118.2466229,
+              34.0759684
+            ],
+            [
+              -118.246359,
+              34.0756218
+            ],
+            [
+              -118.2462746,
+              34.075552
+            ],
+            [
+              -118.2474948,
+              34.0736082
+            ],
+            [
+              -118.2477538,
+              34.074164
+            ],
+            [
+              -118.2478236,
+              34.0742555
+            ],
+            [
+              -118.248124,
+              34.0749158
+            ],
+            [
+              -118.2484752,
+              34.0756419
+            ],
+            [
+              -118.248553,
+              34.075852
+            ],
+            [
+              -118.2486855,
+              34.0765852
+            ],
+            [
+              -118.2487145,
+              34.0767549
+            ],
+            [
+              -118.2486951,
+              34.0769113
+            ],
+            [
+              -118.2487145,
+              34.0770393
+            ],
+            [
+              -118.248669,
+              34.0770853
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/1229843993",
+      "etiquetas": {
+        "name": "DaVita Dialysis",
+        "amenity": "clinic",
+        "healthcare": "dialysis"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2400068,
+              33.9886895
+            ],
+            [
+              -118.240263,
+              33.988691
+            ],
+            [
+              -118.2402598,
+              33.9890935
+            ],
+            [
+              -118.2400032,
+              33.989092
+            ],
+            [
+              -118.2400037,
+              33.9890312
+            ],
+            [
+              -118.2400068,
+              33.9886895
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/1268982634",
+      "etiquetas": {
+        "name": "M&M Medical Group",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.2918515,
+              34.0717649
+            ],
+            [
+              -118.2918515,
+              34.0717386
+            ],
+            [
+              -118.2918516,
+              34.0717255
+            ],
+            [
+              -118.2918596,
+              34.0717255
+            ],
+            [
+              -118.2918596,
+              34.0717189
+            ],
+            [
+              -118.2918596,
+              34.0717123
+            ],
+            [
+              -118.2919307,
+              34.0717123
+            ],
+            [
+              -118.2919383,
+              34.0717124
+            ],
+            [
+              -118.291946,
+              34.0717124
+            ],
+            [
+              -118.291946,
+              34.0717255
+            ],
+            [
+              -118.2919597,
+              34.0717256
+            ],
+            [
+              -118.2920229,
+              34.0717256
+            ],
+            [
+              -118.2920388,
+              34.0717256
+            ],
+            [
+              -118.2920757,
+              34.0717257
+            ],
+            [
+              -118.2920758,
+              34.0717125
+            ],
+            [
+              -118.2920949,
+              34.0717125
+            ],
+            [
+              -118.2920949,
+              34.0717257
+            ],
+            [
+              -118.2921025,
+              34.0717257
+            ],
+            [
+              -118.2921025,
+              34.0717323
+            ],
+            [
+              -118.2921025,
+              34.0717355
+            ],
+            [
+              -118.2921025,
+              34.0717388
+            ],
+            [
+              -118.2921025,
+              34.071752
+            ],
+            [
+              -118.2921025,
+              34.0717553
+            ],
+            [
+              -118.2921024,
+              34.0717586
+            ],
+            [
+              -118.2921024,
+              34.0717652
+            ],
+            [
+              -118.2918515,
+              34.0717649
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/1455915314",
+      "etiquetas": {
+        "name": "Hollygrove, Pacifc Clinics",
+        "amenity": "social_facility",
+        "healthcare": "clinic"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.3264902,
+              34.0861344
+            ],
+            [
+              -118.3245496,
+              34.0861377
+            ],
+            [
+              -118.3245476,
+              34.0853979
+            ],
+            [
+              -118.3264975,
+              34.0853912
+            ],
+            [
+              -118.3264902,
+              34.0861344
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "way/1494456504",
+      "etiquetas": {
+        "amenity": "hospital",
+        "healthcare": "hospital"
+      },
+      "geometria": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.1875194,
+              34.0247016
+            ],
+            [
+              -118.1875233,
+              34.0244841
+            ],
+            [
+              -118.187503,
+              34.0244828
+            ],
+            [
+              -118.1875114,
+              34.0240267
+            ],
+            [
+              -118.1875607,
+              34.0240268
+            ],
+            [
+              -118.1882439,
+              34.0240277
+            ],
+            [
+              -118.1882505,
+              34.0245693
+            ],
+            [
+              -118.18788,
+              34.024576
+            ],
+            [
+              -118.1878781,
+              34.024697
+            ],
+            [
+              -118.1875194,
+              34.0247016
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
