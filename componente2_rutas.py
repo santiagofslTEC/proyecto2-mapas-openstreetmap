@@ -31,10 +31,18 @@ ALGORITMOS = [
 ]
 
 CATEGORIAS = [
-    ('corta', 500, 1500),
-    ('media', 2500, 4000),
-    ('larga', 5500, 7500),
+    ('corta', 100, 1000),
+    ('media', 1000, 5000),
+    ('larga', 5000, 8000),
 ]
+
+
+def cumple_intervalo(categoria, distancia):
+    if categoria == 'corta':
+        return 0 < distancia <= 1000
+    if categoria == 'media':
+        return 1000 < distancia <= 5000
+    return distancia > 5000
 
 
 def preparar_parejas(G, raiz, cantidad_por_categoria):
@@ -69,7 +77,7 @@ def preparar_parejas(G, raiz, cantidad_por_categoria):
 
             if origen == destino or (origen, destino) in usadas:
                 continue
-            if not distancia_min <= distancia_nodos <= distancia_max:
+            if not cumple_intervalo(categoria, distancia_nodos):
                 continue
             if busquedas.buscar_bidireccional(G, origen, destino) is None:
                 continue
@@ -87,6 +95,27 @@ def preparar_parejas(G, raiz, cantidad_por_categoria):
             raise RuntimeError('No se encontraron suficientes parejas de tipo ' + categoria)
 
     return parejas
+
+
+def verificar_parejas(parejas, cantidad_por_categoria):
+    esperadas = cantidad_por_categoria * len(CATEGORIAS)
+    if len(parejas) != esperadas:
+        raise RuntimeError(f'Se esperaban {esperadas} parejas y se obtuvieron {len(parejas)}')
+
+    usadas = set()
+    conteos = {categoria: 0 for categoria, _, _ in CATEGORIAS}
+    for pareja in parejas:
+        clave = (pareja['origen'], pareja['destino'])
+        if clave in usadas:
+            raise RuntimeError('Hay una pareja repetida')
+        usadas.add(clave)
+        if not cumple_intervalo(pareja['categoria'], pareja['distancia_recta']):
+            raise RuntimeError('Una pareja no cumple el intervalo solicitado')
+        conteos[pareja['categoria']] += 1
+
+    if any(cantidad != cantidad_por_categoria for cantidad in conteos.values()):
+        raise RuntimeError('No hay exactamente cinco parejas por intervalo')
+    return conteos
 
 
 def trabajador_iddfs(G, origen, destino, conexion):
@@ -281,9 +310,13 @@ def grafica_mapa(G, pareja, rutas):
         Line2D([], [], marker='o', linestyle='', color='#e34948',
                markeredgecolor='black', label='Destino'),
     ])
-    ax.set_title('Componente 2: rutas de una pareja corta')
-    fig.legend(handles=leyenda, loc='lower center', ncol=5, frameon=False)
-    fig.subplots_adjust(bottom=0.12)
+    fig.set_facecolor('white')
+    ax.set_facecolor('white')
+    ax.set_title('Componente 2: rutas de una pareja corta', fontsize=14, pad=10)
+    fig.legend(handles=leyenda, loc='lower center', bbox_to_anchor=(0.5, 0.035),
+               ncol=5, frameon=False, fontsize=8)
+    fig.text(0.5, 0.008, '© OpenStreetMap contributors', ha='center', fontsize=8)
+    fig.subplots_adjust(bottom=0.15)
     fig.savefig('resultados/componente2_mapa_rutas.png', dpi=180, bbox_inches='tight')
     plt.close(fig)
 
@@ -294,6 +327,7 @@ def main():
     raiz = kdtree.construir_kd(puntos)
     cantidad = 1 if PILOTO else 5
     parejas = preparar_parejas(G, raiz, cantidad)
+    conteos = verificar_parejas(parejas, cantidad)
 
     # Calcula el factor antes de empezar a medir.
     problema = busquedas.ProblemaRuta(G, parejas[0]['origen'], parejas[0]['destino'])
@@ -301,10 +335,12 @@ def main():
 
     print(f'Vertices: {G.number_of_nodes()}   Aristas: {G.number_of_edges()}')
     print(f'Parejas: {len(parejas)}   Limite IDDFS: {LIMITE_IDDFS} s')
+    print('Parejas verificadas por intervalo:', conteos)
     filas = []
     rutas_representativas = {}
     rutas_validas = 0
     costos_optimos = 0
+    profundidades_bfs_bidireccional = 0
     profundidades_iguales = 0
 
     for numero, pareja in enumerate(parejas, start=1):
@@ -352,6 +388,11 @@ def main():
         bfs = resultados_consulta['BFS']
         iddfs = resultados_consulta['IDDFS']
         bidireccional = resultados_consulta['Bidireccional']
+        if bfs['estado'] != 'ok' or bidireccional['estado'] != 'ok':
+            raise RuntimeError('BFS o bidireccional no encontraron una ruta válida')
+        if bfs['aristas'] != bidireccional['aristas']:
+            raise RuntimeError('BFS y bidireccional no coinciden en profundidad')
+        profundidades_bfs_bidireccional += 1
         if iddfs['estado'] == 'ok':
             if not bfs['aristas'] == iddfs['aristas'] == bidireccional['aristas']:
                 raise RuntimeError('BFS, IDDFS y bidireccional no coinciden en profundidad')
@@ -378,6 +419,8 @@ def main():
         print('Ejecuciones guardadas:', len(filas_guardadas), 'de', esperadas)
         print('Rutas exitosas y validas:', rutas_validas)
         print('Costos iguales entre UCS y A*:', costos_optimos, 'de', len(parejas))
+        print('Profundidades iguales entre BFS y bidireccional:',
+              profundidades_bfs_bidireccional, 'de', len(parejas))
         print('Profundidades iguales con IDDFS terminado:', profundidades_iguales)
         print('Graficas guardadas en resultados/')
 
