@@ -202,10 +202,18 @@ El experimento completo se ejecuta con:
 python componente2_rutas.py
 ```
 
-Usa la semilla 7 y prepara 15 parejas: cinco cortas, cinco medias y cinco largas. Construye el
-KD-Tree una sola vez, precalcula el factor de la heurística y mide cada búsqueda con
-`time.perf_counter`. IDDFS se ejecuta en otro proceso con un límite de 5 segundos para distinguir
-`tiempo agotado` de `sin ruta`.
+Usa la semilla 7 y prepara 15 parejas según la distancia recta entre los vértices finales: cinco
+cortas (`0 < d <= 1000 m`), cinco medias (`1000 < d <= 5000 m`) y cinco largas (`d > 5000 m`). Los
+límites prácticos para generar candidatos son 100–1000 m, 1000–5000 m y 5000–8000 m, pero después de
+ajustar cada coordenada con el KD-Tree se vuelve a comprobar el intervalo estricto. También se exige
+que las parejas sean distintas y alcanzables, y se verifica que existan exactamente cinco por grupo
+antes de medir.
+
+El experimento construye el KD-Tree una sola vez, precalcula el factor de la heurística y mide cada
+búsqueda con `time.perf_counter`. IDDFS se ejecuta en otro proceso con un límite de 5 segundos para
+distinguir `tiempo agotado` de `sin ruta`. Todas las rutas exitosas se validan; UCS y A* deben
+coincidir en costo, BFS y bidireccional deben coincidir en aristas en las 15 consultas, e IDDFS debe
+coincidir con ellos cuando termina.
 
 El límite pertenece a `componente2_rutas.py`; `buscar_iddfs` por sí sola no tiene timeout. Para una
 aplicación interactiva o una prueba nueva hay que envolverla con un límite externo y registrar el
@@ -223,19 +231,22 @@ Los resultados oficiales actuales son:
 
 | Algoritmo | Exitosas | Tiempo agotado | Tiempo promedio de consultas exitosas |
 |---|---:|---:|---:|
-| BFS | 15 | 0 | 47.538 ms |
-| DFS | 15 | 0 | 479.451 ms |
-| UCS | 15 | 0 | 50.371 ms |
-| IDDFS | 4 | 11 | 45.720 ms |
-| Bidireccional | 15 | 0 | 0.647 ms |
-| Greedy | 15 | 0 | 0.514 ms |
-| A* | 15 | 0 | 4.891 ms |
+| BFS | 15 | 0 | 38.841 ms |
+| DFS | 15 | 0 | 408.585 ms |
+| UCS | 15 | 0 | 40.283 ms |
+| IDDFS | 6 | 9 | 118.212 ms |
+| Bidireccional | 15 | 0 | 0.680 ms |
+| Greedy | 15 | 0 | 0.498 ms |
+| A* | 15 | 0 | 5.102 ms |
 
-En total hubo 94 rutas exitosas. UCS y A* coincidieron en el costo óptimo en las 15 parejas. BFS,
-IDDFS y bidireccional coincidieron en el número mínimo de aristas en las cuatro consultas donde
-IDDFS terminó. La limitación principal de IDDFS es el crecimiento rápido de la búsqueda de árbol:
-11 de sus 15 ejecuciones alcanzaron el límite de 5 segundos y se dejaron sin longitud ni ruta, en
-lugar de inventar resultados.
+En total hubo 96 rutas exitosas. UCS y A* coincidieron en el costo óptimo en las 15 parejas. BFS y
+bidireccional coincidieron en el número mínimo de aristas en las 15 consultas; IDDFS también coincidió
+en las seis donde terminó. Nueve ejecuciones de IDDFS alcanzaron el límite de 5 segundos y se dejaron
+sin longitud ni ruta, en lugar de inventar resultados.
+
+La ejecución corregida se realizó en una MacBook Pro con Apple M5 Pro de 15 núcleos, 24 GB de memoria
+y Python 3.13.18. A* mantuvo la optimalidad de UCS y fue 7.90 veces más rápido al comparar los tiempos
+promedio (5.102 ms contra 40.283 ms), por lo que sigue siendo la opción predeterminada del planeador.
 
 ## Coordenadas y reutilización para el componente 3
 
